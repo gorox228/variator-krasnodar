@@ -20,11 +20,11 @@
   <meta property="og:description" content="Честная дефектовка до ремонта, замена масла от 2 500 ₽, устранение ошибки P0868 и установка доп. радиаторов охлаждения. Ул. Е. Бершанской, 345/6." />
   <meta property="og:image" content="./images/real/hero-workshop.webp" />
 
-  <!-- Classic Editorial Typography: Cormorant Garamond + Source Sans 3 + IBM Plex Mono (Full Cyrillic) -->
+  <!-- Typography matching prostoservis: Golos Text + JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
     rel="stylesheet"
   />
 
@@ -66,9 +66,9 @@
   </script>
 </head>
 <body class="bg-[#F5F3EE] text-[#151618] pb-16 md:pb-0">
-  <!-- ULTRA-REFINED MASTHEAD RAIL (Desktop) -->
+  <!-- TOP LIVE STATUS BAR (Desktop) -->
   <div class="hidden md:block bg-[#111214] text-[#C8C5BC] border-b border-[#24262B]">
-    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 h-9 flex items-center justify-between font-mono text-[10.5px] tracking-[0.11em] uppercase">
+    <div class="max-w-[1400px] mx-auto px-6 lg:px-12 h-9 flex items-center justify-between font-mono text-[10.5px] tracking-[0.06em] uppercase">
       <div class="flex items-center gap-6">
         <span class="inline-flex items-center gap-2 text-[#EFECE4]">
           <span class="w-1.5 h-1.5 bg-[#F0BE00]"></span>
@@ -79,7 +79,7 @@
       <div class="flex items-center gap-6">
         <span id="live-hours-rail" class="inline-flex items-center gap-2 text-[#EFECE4]">
           <span id="live-hours-dot" class="w-1.5 h-1.5 bg-[#59B374]"></span>
-          <span id="live-hours-text">Ежедневно 09:00–18:00 (Краснодар)</span>
+          <span id="live-hours-text">Ежедневно 09:00–18:00</span>
         </span>
         <span class="text-[#F0BE00]">4.6 ★ Яндекс Карты</span>
       </div>
@@ -88,7 +88,7 @@
 
   <!-- 01. STICKY HEADER -->
   <header class="sticky top-0 z-40 bg-[#F5F3EE] border-b border-[#151618]">
-    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-12 h-[74px] flex items-center justify-between gap-4">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-12 h-[72px] flex items-center justify-between gap-4">
       <!-- Brand Signature with Uploaded CVT Cube Mark -->
       <a href="#top" class="flex items-center gap-3 sm:gap-3.5 min-w-0">
         <span class="w-9 h-9 sm:w-10 sm:h-10 border border-[#151618] bg-[#FBFBF8] p-1 flex items-center justify-center shrink-0">
@@ -101,38 +101,37 @@
           />
         </span>
         <div class="leading-none min-w-0">
-          <div class="font-editorial font-bold text-[20px] sm:text-[24px] tracking-[-0.01em] text-[#111214] truncate">
-            Вариатор Краснодар
+          <div class="font-bold text-[15px] sm:text-[17px] tracking-[-0.02em] uppercase text-[#111214] truncate">
+            ВАРИАТОР КРАСНОДАР
           </div>
-          <div class="font-mono text-[9.5px] tracking-[0.14em] sm:tracking-[0.18em] uppercase text-[#66686E] mt-1">
+          <div class="font-mono text-[9.5px] tracking-[0.12em] uppercase text-[#66686E] mt-1">
             CVT · АКПП · DSG<span class="hidden sm:inline"> · Мастерская трансмиссий</span>
           </div>
         </div>
       </a>
 
       <!-- 4 Anchor Links with Active Scroll Spy -->
-      <nav aria-label="Основная навигация" class="hidden lg:flex items-center gap-9 text-[14px] font-medium tracking-[0.01em] text-[#222428]">
+      <nav aria-label="Основная навигация" class="hidden lg:flex items-center gap-8 text-[14px] font-medium text-[#222428]">
         <a href="#prices" data-nav-target="prices" class="editorial-link py-1 hover:text-[#111214]">Услуги и цены</a>
         <a href="#symptoms" data-nav-target="symptoms" class="editorial-link py-1 hover:text-[#111214]">Симптомы</a>
         <a href="#reviews" data-nav-target="reviews" class="editorial-link py-1 hover:text-[#111214]">Работы и отзывы</a>
         <a href="#contacts" data-nav-target="contacts" class="editorial-link py-1 hover:text-[#111214]">Как доехать</a>
       </nav>
 
-      <!-- Phone + Refined Primary CTA -->
-      <div class="flex items-center gap-5">
+      <!-- Phone + Direct Scroll CTA to #booking -->
+      <div class="flex items-center gap-4">
         <a
           href="tel:+79183131912"
-          class="hidden sm:inline-block font-mono text-[13.5px] font-medium tabular-nums text-[#111214] hover:text-[#C94112] transition-colors"
+          class="hidden sm:inline-block font-mono text-[13.5px] font-semibold tabular-nums text-[#111214] hover:text-[#C94112] transition-colors"
         >
           +7 (918) 313-19-12
         </a>
-        <button
-          type="button"
-          data-open-booking
-          class="hidden sm:inline-flex items-center justify-center bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[13px] font-semibold tracking-[0.02em] px-5 py-2.5 rounded-[2px] transition-colors cursor-pointer whitespace-nowrap"
+        <a
+          href="#booking"
+          class="hidden sm:inline-flex items-center justify-center bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[13px] font-semibold px-5 py-2.5 rounded-[2px] transition-colors whitespace-nowrap"
         >
           Записаться на диагностику
-        </button>
+        </a>
 
         <button
           id="mobile-menu-btn"
@@ -142,7 +141,7 @@
           aria-label="Открыть меню"
           class="lg:hidden inline-flex items-center justify-center w-10 h-10 border border-[#151618] rounded-[2px] text-[#151618]"
         >
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6">
             <line x1="3" y1="6" x2="17" y2="6" />
             <line x1="3" y1="10" x2="17" y2="10" />
             <line x1="3" y1="14" x2="17" y2="14" />
@@ -153,61 +152,59 @@
 
     <!-- Mobile Menu -->
     <div id="mobile-menu" class="hidden lg:hidden border-t border-[#D6D1C6] bg-[#FBFBF8]">
-      <div class="px-5 py-5 flex flex-col">
-        <a href="#prices" class="py-3 font-editorial text-[22px] font-semibold border-b border-[#E7E3D9]">Услуги и цены</a>
-        <a href="#symptoms" class="py-3 font-editorial text-[22px] font-semibold border-b border-[#E7E3D9]">Симптомы</a>
-        <a href="#reviews" class="py-3 font-editorial text-[22px] font-semibold border-b border-[#E7E3D9]">Работы и отзывы</a>
-        <a href="#contacts" class="py-3 font-editorial text-[22px] font-semibold border-b border-[#E7E3D9]">Как доехать</a>
+      <div class="px-5 py-4 flex flex-col">
+        <a href="#prices" class="py-3 text-[15px] font-semibold border-b border-[#E7E3D9]">Услуги и цены</a>
+        <a href="#symptoms" class="py-3 text-[15px] font-semibold border-b border-[#E7E3D9]">Симптомы</a>
+        <a href="#reviews" class="py-3 text-[15px] font-semibold border-b border-[#E7E3D9]">Работы и отзывы</a>
+        <a href="#contacts" class="py-3 text-[15px] font-semibold border-b border-[#E7E3D9]">Как доехать</a>
         <div class="pt-4 flex flex-col gap-3">
-          <a href="tel:+79183131912" class="font-mono text-[15px] font-medium text-[#111214]">
+          <a href="tel:+79183131912" class="font-mono text-[15px] font-semibold text-[#111214]">
             +7 (918) 313-19-12
           </a>
-          <button
-            type="button"
-            data-open-booking
-            class="w-full bg-[#C94112] text-[#FBFBF8] text-[14px] font-semibold py-3 rounded-[2px]"
+          <a
+            href="#booking"
+            class="w-full text-center bg-[#C94112] text-[#FBFBF8] text-[14px] font-semibold py-3 rounded-[2px]"
           >
             Записаться на диагностику
-          </button>
+          </a>
         </div>
       </div>
     </div>
   </header>
 
   <main id="top">
-    <!-- 02. EDITORIAL HERO — ARCHITECTURAL ASYMMETRIC SPLIT -->
+    <!-- 02. ARCHITECTURAL ASYMMETRIC HERO -->
     <section class="border-b border-[#D6D1C6]">
       <div class="max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-12">
-        <!-- Left 6 Columns: Classic Sculpted Typography & Foreman Copy -->
+        <!-- Left 6 Columns: Crisp Golos Text Hierarchy -->
         <div class="lg:col-span-6 px-5 sm:px-8 lg:px-12 py-12 lg:py-16 flex flex-col justify-between lg:border-r border-[#D6D1C6]">
           <div>
-            <div class="flex items-center gap-3 font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#5C5E64] mb-7">
-              <span class="inline-block px-2 py-0.5 bg-[#F0BE00] text-[#111214] font-semibold">01</span>
+            <div class="flex items-center gap-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#5C5E64] mb-6">
+              <span class="inline-block px-2 py-0.5 bg-[#F0BE00] text-[#111214] font-bold">01</span>
               <span>Специализированная мастерская · Краснодар</span>
             </div>
 
-            <h1 class="font-editorial text-[44px] sm:text-[56px] xl:text-[64px] font-semibold leading-[0.98] tracking-[-0.02em] text-[#111214]">
-              Ремонт вариаторов, АКПП и DSG <em class="italic font-medium text-[#2A2C30]">с честной дефектовкой</em>
+            <h1 class="font-display text-[34px] sm:text-[42px] xl:text-[48px] font-bold leading-[1.06] text-[#111214]">
+              Ремонт вариаторов, АКПП и DSG с честной дефектовкой
             </h1>
 
-            <p class="mt-7 text-[16px] sm:text-[17px] leading-[1.65] text-[#3B3D42] max-w-[48ch]">
-              Сначала — компьютерная диагностика, замер рабочего давления и разборка агрегата в вашем присутствии. Показываем причину пинков, гула или ошибки <span class="font-mono text-[15px] font-semibold text-[#111214]">P0868</span> и фиксируем точную смету до начала ремонта.
+            <p class="mt-6 text-[16px] sm:text-[16.5px] leading-[1.65] text-[#3B3D42] max-w-[48ch]">
+              Сначала — компьютерная диагностика, замер рабочего давления и разборка агрегата в вашем присутствии. Показываем причину пинков, гула или ошибки <span class="font-mono text-[14.5px] font-semibold text-[#111214]">P0868</span> и фиксируем точную смету до начала ремонта.
             </p>
 
             <!-- Decisive Action Pair -->
-            <div class="mt-9 flex flex-col sm:flex-row gap-3.5">
-              <button
-                type="button"
-                data-open-booking
-                class="inline-flex items-center justify-center bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[14px] font-semibold tracking-[0.02em] px-7 py-4 rounded-[2px] transition-colors cursor-pointer"
+            <div class="mt-8 flex flex-col sm:flex-row gap-3.5">
+              <a
+                href="#booking"
+                class="inline-flex items-center justify-center bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[14px] font-semibold px-7 py-3.5 rounded-[2px] transition-colors"
               >
                 Записаться на диагностику
-              </button>
+              </a>
               <a
                 href="https://wa.me/79183131912?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5!%20%D0%9D%D1%83%D0%B6%D0%BD%D0%B0%20%D0%BA%D0%BE%D0%BD%D1%81%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%86%D0%B8%D1%8F%20%D0%BF%D0%BE%20%D0%BA%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B5%20%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%B0%D1%87."
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center justify-center gap-2.5 bg-transparent hover:bg-[#111214] text-[#111214] hover:text-[#FBFBF8] border border-[#111214] text-[14px] font-semibold px-6 py-4 rounded-[2px] transition-colors"
+                class="inline-flex items-center justify-center gap-2.5 bg-transparent hover:bg-[#111214] text-[#111214] hover:text-[#FBFBF8] border border-[#111214] text-[14px] font-semibold px-6 py-3.5 rounded-[2px] transition-colors"
               >
                 <span>Написать в WhatsApp</span>
                 <span aria-hidden="true" class="font-mono text-sm">→</span>
@@ -215,18 +212,18 @@
             </div>
           </div>
 
-          <!-- Fine Editorial Spec Ledger at Base of Hero -->
+          <!-- Fine Architectural Spec Ledger -->
           <div class="mt-12 pt-6 border-t border-[#D6D1C6] grid grid-cols-1 sm:grid-cols-3 gap-5">
             <div>
-              <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80]">Репутация</div>
-              <div class="mt-1.5 font-mono text-[13.5px] font-medium text-[#111214]">4.6 ★ Яндекс Карты</div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80]">Репутация</div>
+              <div class="mt-1.5 font-mono text-[13.5px] font-semibold text-[#111214]">4.6 ★ Яндекс Карты</div>
             </div>
             <div class="sm:border-l sm:border-[#D6D1C6] sm:pl-5">
-              <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80]">Адрес бокса</div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80]">Адрес бокса</div>
               <div class="mt-1.5 text-[14px] font-semibold text-[#111214]">ул. Е. Бершанской, 345/6</div>
             </div>
             <div class="sm:border-l sm:border-[#D6D1C6] sm:pl-5">
-              <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80]">Оплата</div>
+              <div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80]">Оплата</div>
               <div class="mt-1.5 text-[14px] font-semibold text-[#111214]">Карта, СБП, безнал</div>
             </div>
           </div>
@@ -234,7 +231,11 @@
 
         <!-- Right 6 Columns: Gallery Photographic Plate + Docked Obsidian Spec Plaque -->
         <div class="lg:col-span-6 p-5 sm:p-8 lg:p-10 bg-[#EDE9E0] flex flex-col justify-between">
-          <figure class="photo-plate bg-[#111214] border border-[#151618] overflow-hidden">
+          <figure
+            data-lightbox-src="./images/real/hero-workshop.webp"
+            data-lightbox-caption="Дефектовка и ревизия гидроблока вариатора CVT на столе мастера · ул. Е. Бершанской, 345/6"
+            class="photo-plate bg-[#111214] border border-[#151618] overflow-hidden cursor-zoom-in"
+          >
             <div class="aspect-[4/3] w-full overflow-hidden">
               <img
                 src="./images/real/hero-workshop.webp"
@@ -244,7 +245,7 @@
                 fetchpriority="high"
               />
             </div>
-            <figcaption class="bg-[#111214] text-[#DFDCD4] px-4 py-3 flex flex-wrap items-center justify-between gap-2 font-mono text-[10.5px] tracking-[0.11em] uppercase">
+            <figcaption class="bg-[#111214] text-[#DFDCD4] px-4 py-3 flex flex-wrap items-center justify-between gap-2 font-mono text-[10.5px] tracking-[0.08em] uppercase">
               <span class="inline-flex items-center gap-2">
                 <span class="w-1.5 h-1.5 bg-[#C94112]"></span>
                 Фото из бокса · Дефектовка гидроблока CVT
@@ -256,20 +257,20 @@
           <!-- Tailored Architectural Index Strip -->
           <div class="mt-5 grid grid-cols-2 sm:grid-cols-4 border border-[#151618] bg-[#FBFBF8] divide-y sm:divide-y-0 sm:divide-x divide-[#D6D1C6]">
             <div class="px-4 py-3.5">
-              <div class="font-mono text-[9.5px] uppercase tracking-[0.13em] text-[#787A80]">Ремонт</div>
-              <div class="font-editorial text-[24px] font-semibold leading-none text-[#111214] mt-1">93% <span class="font-sans text-[12px] font-normal text-[#5C5E64]">полож.</span></div>
+              <div class="font-mono text-[9.5px] uppercase tracking-[0.1em] text-[#787A80]">Ремонт</div>
+              <div class="font-mono text-[18px] font-bold leading-tight text-[#111214] mt-1">93% <span class="font-sans text-[12px] font-normal text-[#5C5E64]">полож.</span></div>
             </div>
             <div class="px-4 py-3.5">
-              <div class="font-mono text-[9.5px] uppercase tracking-[0.13em] text-[#787A80]">Диагностика</div>
-              <div class="font-editorial text-[24px] font-semibold leading-none text-[#111214] mt-1">100% <span class="font-sans text-[12px] font-normal text-[#5C5E64]">полож.</span></div>
+              <div class="font-mono text-[9.5px] uppercase tracking-[0.1em] text-[#787A80]">Диагностика</div>
+              <div class="font-mono text-[18px] font-bold leading-tight text-[#111214] mt-1">100% <span class="font-sans text-[12px] font-normal text-[#5C5E64]">полож.</span></div>
             </div>
             <div class="px-4 py-3.5">
-              <div class="font-mono text-[9.5px] uppercase tracking-[0.13em] text-[#787A80]">Замена масла</div>
-              <div class="font-mono text-[15px] font-semibold leading-tight text-[#111214] mt-1.5 tabular-nums">от 2 500 ₽</div>
+              <div class="font-mono text-[9.5px] uppercase tracking-[0.1em] text-[#787A80]">Замена масла</div>
+              <div class="font-mono text-[15px] font-bold leading-tight text-[#111214] mt-1.5 tabular-nums">от 2 500 ₽</div>
             </div>
             <div class="px-4 py-3.5 bg-[#111214] text-[#FBFBF8]">
-              <div class="font-mono text-[9.5px] uppercase tracking-[0.13em] text-[#A2A4AC]">Гостям края</div>
-              <div class="font-editorial text-[24px] font-semibold leading-none text-[#F0BE00] mt-1">−10%</div>
+              <div class="font-mono text-[9.5px] uppercase tracking-[0.1em] text-[#A2A4AC]">Гостям края</div>
+              <div class="font-mono text-[19px] font-bold leading-tight text-[#F0BE00] mt-1">−10%</div>
             </div>
           </div>
         </div>
@@ -278,15 +279,14 @@
 
     <!-- 03. INTERACTIVE DIAGNOSTIC DOSSIER (WITH REAL MATCHED BOX PHOTOS) -->
     <section id="symptoms" class="border-b border-[#D6D1C6] scroll-mt-18">
-      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
-        <!-- Editorial Header -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-10 border-b border-[#151618]">
+      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-22">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-9 border-b border-[#151618]">
           <div class="lg:col-span-7">
-            <div class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#C94112] font-medium mb-3">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold mb-2.5">
               02 / Первичная дефектовочная карта
             </div>
-            <h2 class="font-editorial text-[36px] sm:text-[46px] font-semibold leading-[1.03] tracking-[-0.02em] text-[#111214]">
-              По каким симптомам <em class="italic font-medium">к нам приезжают</em>
+            <h2 class="font-display text-[30px] sm:text-[38px] font-bold leading-[1.08] text-[#111214]">
+              По каким симптомам к нам приезжают
             </h2>
           </div>
           <div class="lg:col-span-5 lg:self-end">
@@ -296,8 +296,7 @@
           </div>
         </div>
 
-        <!-- 5 / 7 Split: Borderless Rail + Archival Inspection Dossier -->
-        <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+        <div class="mt-9 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           <!-- Left: Clean Typographic Selector Rail -->
           <div role="tablist" aria-label="Симптомы неисправностей КПП" class="lg:col-span-5 border-t border-[#D6D1C6] divide-y divide-[#D6D1C6]">
             <button
@@ -305,13 +304,13 @@
               role="tab"
               aria-selected="true"
               data-symptom="jerks"
-              class="symptom-btn w-full text-left py-5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
+              class="symptom-btn w-full text-left py-4.5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
             >
               <div class="flex items-baseline justify-between gap-4">
-                <span class="symptom-title font-editorial text-[26px] font-semibold leading-tight text-[#303236]">Пинки и рывки</span>
-                <span class="symptom-code font-mono text-[10.5px] tracking-widest text-[#787A80]">01</span>
+                <span class="symptom-title text-[18px] font-semibold leading-snug text-[#303236]">Пинки и рывки</span>
+                <span class="symptom-code font-mono text-[11px] font-medium text-[#787A80]">01</span>
               </div>
-              <p class="text-[13.5px] text-[#5C5E64] mt-1.5">Толчки на горячую, задержки при включении D/R, пробуксовка</p>
+              <p class="text-[13.5px] text-[#5C5E64] mt-1">Толчки на горячую, задержки при включении D/R, пробуксовка</p>
             </button>
 
             <button
@@ -319,13 +318,13 @@
               role="tab"
               aria-selected="false"
               data-symptom="noise"
-              class="symptom-btn w-full text-left py-5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
+              class="symptom-btn w-full text-left py-4.5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
             >
               <div class="flex items-baseline justify-between gap-4">
-                <span class="symptom-title font-editorial text-[26px] font-semibold leading-tight text-[#303236]">Гул или вой</span>
-                <span class="symptom-code font-mono text-[10.5px] tracking-widest text-[#787A80]">02</span>
+                <span class="symptom-title text-[18px] font-semibold leading-snug text-[#303236]">Гул или вой</span>
+                <span class="symptom-code font-mono text-[11px] font-medium text-[#787A80]">02</span>
               </div>
-              <p class="text-[13.5px] text-[#5C5E64] mt-1.5">Нарастающий шум на разгоне, износ подшипников конусов</p>
+              <p class="text-[13.5px] text-[#5C5E64] mt-1">Нарастающий шум на разгоне, износ подшипников конусов</p>
             </button>
 
             <button
@@ -333,13 +332,13 @@
               role="tab"
               aria-selected="false"
               data-symptom="p0868"
-              class="symptom-btn w-full text-left py-5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
+              class="symptom-btn w-full text-left py-4.5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
             >
               <div class="flex items-baseline justify-between gap-4">
-                <span class="symptom-title font-editorial text-[26px] font-semibold leading-tight text-[#303236]">Ошибка Check / P0868</span>
-                <span class="symptom-code font-mono text-[10.5px] tracking-widest text-[#787A80]">03</span>
+                <span class="symptom-title text-[18px] font-semibold leading-snug text-[#303236]">Ошибка Check / P0868</span>
+                <span class="symptom-code font-mono text-[11px] font-medium text-[#787A80]">03</span>
               </div>
-              <p class="text-[13.5px] text-[#5C5E64] mt-1.5">Низкое давление масла, аварийный режим, падение тяги</p>
+              <p class="text-[13.5px] text-[#5C5E64] mt-1">Низкое давление масла, аварийный режим, падение тяги</p>
             </button>
 
             <button
@@ -347,13 +346,13 @@
               role="tab"
               aria-selected="false"
               data-symptom="overheat"
-              class="symptom-btn w-full text-left py-5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
+              class="symptom-btn w-full text-left py-4.5 px-4 hover:bg-[#FBFBF8] cursor-pointer"
             >
               <div class="flex items-baseline justify-between gap-4">
-                <span class="symptom-title font-editorial text-[26px] font-semibold leading-tight text-[#303236]">Перегрев в жару</span>
-                <span class="symptom-code font-mono text-[10.5px] tracking-widest text-[#787A80]">04</span>
+                <span class="symptom-title text-[18px] font-semibold leading-snug text-[#303236]">Перегрев в жару</span>
+                <span class="symptom-code font-mono text-[11px] font-medium text-[#787A80]">04</span>
               </div>
-              <p class="text-[13.5px] text-[#5C5E64] mt-1.5">Защита от перегрева в летних пробках Краснодара и на трассе</p>
+              <p class="text-[13.5px] text-[#5C5E64] mt-1">Защита от перегрева в летних пробках Краснодара и на трассе</p>
             </button>
 
             <button
@@ -361,41 +360,39 @@
               role="tab"
               aria-selected="false"
               data-symptom="oil"
-              class="symptom-btn w-full text-left py-5 px-4 hover:bg-[#FBFBF8] cursor-pointer border-b border-[#D6D1C6]"
+              class="symptom-btn w-full text-left py-4.5 px-4 hover:bg-[#FBFBF8] cursor-pointer border-b border-[#D6D1C6]"
             >
               <div class="flex items-baseline justify-between gap-4">
-                <span class="symptom-title font-editorial text-[26px] font-semibold leading-tight text-[#303236]">Плановая замена масла</span>
-                <span class="symptom-code font-mono text-[10.5px] tracking-widest text-[#787A80]">05</span>
+                <span class="symptom-title text-[18px] font-semibold leading-snug text-[#303236]">Плановая замена масла</span>
+                <span class="symptom-code font-mono text-[11px] font-medium text-[#787A80]">05</span>
               </div>
-              <p class="text-[13.5px] text-[#5C5E64] mt-1.5">Обслуживание CVT и АКПП каждые 40–50 тыс. км с фильтрами</p>
+              <p class="text-[13.5px] text-[#5C5E64] mt-1">Обслуживание CVT и АКПП каждые 40–50 тыс. км с фильтрами</p>
             </button>
           </div>
 
-          <!-- Right: Archival Dossier Sheet with Live Matched Photo -->
+          <!-- Right: Inspection Dossier Sheet with Live Matched Photo -->
           <div role="tabpanel" class="lg:col-span-7 bg-[#FBFBF8] border border-[#151618]">
-            <!-- Top Dossier Masthead -->
             <div class="px-6 sm:px-8 py-4 border-b border-[#D6D1C6] flex flex-wrap items-center justify-between gap-2 bg-[#F5F3EE]">
-              <span class="font-mono text-[10.5px] uppercase tracking-[0.15em] text-[#5C5E64]">
+              <span class="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[#5C5E64]">
                 Техническая справка мастера-приёмщика
               </span>
               <span id="sym-code" class="font-mono text-[11px] font-semibold text-[#C94112]">01 / SYM-01</span>
             </div>
 
             <div class="p-6 sm:p-8">
-              <!-- Title + Matched Real Box Thumbnail -->
               <div class="grid grid-cols-1 sm:grid-cols-12 gap-6 items-start">
                 <div class="sm:col-span-7">
-                  <h3 id="sym-title" class="font-editorial text-[32px] sm:text-[36px] font-semibold leading-[1.06] text-[#111214]">
+                  <h3 id="sym-title" class="font-display text-[24px] sm:text-[26px] font-bold leading-[1.15] text-[#111214]">
                     Пинки, рывки и пробуксовка
                   </h3>
 
                   <div class="mt-5">
-                    <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80] mb-2">
+                    <div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80] mb-2">
                       Рекомендация по движению
                     </div>
                     <div
                       id="sym-status"
-                      class="inline-flex items-center gap-2.5 px-3 py-1.5 font-mono text-[10.5px] font-medium tracking-[0.08em] uppercase bg-[#F0BE00] text-[#111214]"
+                      class="inline-flex items-center gap-2.5 px-3 py-1.5 font-mono text-[10.5px] font-medium tracking-[0.06em] uppercase bg-[#F0BE00] text-[#111214]"
                     >
                       <span id="sym-status-dot" class="w-1.5 h-1.5 bg-[#111214] shrink-0"></span>
                       <span id="sym-status-text">ОГРАНИЧЕННО · БЕЗ РЕЗКИХ РАЗГОНОВ ДО ДИАГНОСТИКИ</span>
@@ -403,7 +400,6 @@
                   </div>
                 </div>
 
-                <!-- Real Box Photo Matched to Selected Symptom -->
                 <div class="sm:col-span-5 border border-[#D6D1C6] bg-[#111214]">
                   <div class="aspect-[4/3] w-full overflow-hidden">
                     <img
@@ -413,29 +409,26 @@
                       class="w-full h-full object-cover"
                     />
                   </div>
-                  <div id="sym-photo-caption" class="px-2.5 py-1.5 font-mono text-[9.5px] uppercase tracking-[0.08em] text-[#D7D4CC]">
+                  <div id="sym-photo-caption" class="px-2.5 py-1.5 font-mono text-[9.5px] uppercase tracking-[0.06em] text-[#D7D4CC]">
                     ФОТО ИЗ БОКСА · ПРОВЕРКА ГИДРОБЛОКА CVT
                   </div>
                 </div>
               </div>
 
-              <!-- Probable Cause -->
               <div class="mt-7 pt-6 border-t border-[#D6D1C6]">
-                <div class="font-mono text-[10px] uppercase tracking-[0.15em] text-[#787A80] mb-2.5">
+                <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#787A80] mb-2">
                   Вероятная причина
                 </div>
-                <p id="sym-cause" class="text-[15.5px] leading-[1.68] text-[#222428]"></p>
+                <p id="sym-cause" class="text-[15px] leading-[1.68] text-[#222428]"></p>
               </div>
 
-              <!-- Diagnostic Protocol -->
               <div class="mt-6 pt-6 border-t border-[#D6D1C6]">
-                <div class="font-mono text-[10px] uppercase tracking-[0.15em] text-[#787A80] mb-3.5">
+                <div class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#787A80] mb-3">
                   Что проверяем на диагностике
                 </div>
-                <ul id="sym-checks" class="space-y-3"></ul>
+                <ul id="sym-checks" class="space-y-2.5"></ul>
               </div>
 
-              <!-- Action Footer -->
               <div class="mt-8 pt-6 border-t border-[#151618] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <p class="text-[13.5px] text-[#5C5E64] max-w-[36ch]">
                   Симптом автоматически подставится в форму записи ниже — мастер подготовит сканер под ваш автомобиль.
@@ -455,27 +448,26 @@
       </div>
     </section>
 
-    <!-- 04. STICKY-SIDEBAR EDITORIAL PRICE LEDGER (ЗАКАЗ-НАРЯД) -->
+    <!-- 04. STICKY-SIDEBAR WORK-ORDER PRICE LEDGER (WITH PER-ROW BOOKING BUTTONS) -->
     <section id="prices" class="border-b border-[#D6D1C6] bg-[#FBFBF8] scroll-mt-18">
-      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-22">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
           <!-- Left Sticky Column (4 cols) -->
           <div class="lg:col-span-4 lg:sticky lg:top-28">
-            <div class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#C94112] font-medium mb-3">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold mb-2.5">
               03 / Заказ-наряд и прайс
             </div>
-            <h2 class="font-editorial text-[36px] sm:text-[44px] font-semibold leading-[1.03] tracking-[-0.02em] text-[#111214]">
-              Прозрачные ставки <em class="italic font-medium">без скрытых доплат</em>
+            <h2 class="font-display text-[30px] sm:text-[36px] font-bold leading-[1.08] text-[#111214]">
+              Прозрачные ставки без скрытых доплат
             </h2>
-            <p class="mt-5 text-[15px] leading-[1.68] text-[#4D4F54]">
+            <p class="mt-4 text-[15px] leading-[1.68] text-[#4D4F54]">
               На регламентные работы указана базовая стоимость. На капитальный ремонт и восстановление гидроблоков итоговую смету называем только после дефектовки — вы заранее знаете перечень деталей и сроки.
             </p>
 
             <div class="mt-7 pt-6 border-t border-[#D6D1C6]">
               <button
                 type="button"
-                data-open-booking
-                data-prefill="Уточнить ориентир стоимости по моей модели автомобиля"
+                data-book-service="Уточнить ориентир стоимости по моей модели авто"
                 class="w-full sm:w-auto bg-[#111214] hover:bg-[#C94112] text-[#FBFBF8] text-[13.5px] font-semibold px-6 py-3.5 rounded-[2px] transition-colors cursor-pointer"
               >
                 Уточнить цену по своей модели
@@ -486,143 +478,216 @@
             </div>
           </div>
 
-          <!-- Right Open Ledger Table (8 cols) -->
+          <!-- Right Open Ledger Table (8 cols) with Direct 'Записаться' per row -->
           <div class="lg:col-span-8">
             <div class="border-t-2 border-[#111214]">
-              <div class="py-3.5 border-b border-[#111214] grid grid-cols-12 font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80]">
-                <div class="col-span-2 sm:col-span-1">№</div>
-                <div class="col-span-6 sm:col-span-7">Наименование работ</div>
-                <div class="col-span-4 text-right">Стоимость</div>
+              <div class="py-3.5 border-b border-[#111214] grid grid-cols-12 font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80]">
+                <div class="col-span-2 sm:col-span-1">Код</div>
+                <div class="col-span-10 sm:col-span-6">Наименование работ</div>
+                <div class="hidden sm:block sm:col-span-3 text-right">Стоимость</div>
+                <div class="hidden sm:block sm:col-span-2 text-right">Запись</div>
               </div>
 
               <div class="divide-y divide-[#D6D1C6]">
                 <!-- Row 01 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">01</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">01</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Компьютерная диагностика CVT, АКПП и DSG
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
                       Чтение ошибок, проверка рабочего давления, температуры жидкости и тестовая поездка со сканером.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right pl-0 sm:pl-4 pt-1">
-                    <span class="font-mono text-[16px] font-semibold text-[#111214] tabular-nums">от 1 ₽<span class="text-[#C94112]">*</span></span>
-                    <div class="font-mono text-[10.5px] text-[#787A80] mt-0.5">условия при записи</div>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[15px] font-semibold text-[#111214] tabular-nums">от 1 ₽<span class="text-[#C94112]">*</span></span>
+                    <div class="font-mono text-[10px] text-[#787A80] mt-0.5">условия при записи</div>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Компьютерная диагностика CVT, АКПП и DSG"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
 
                 <!-- Row 02 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">02</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">02</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Замена масла и фильтров в вариаторе (CVT)
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
                       Снятие поддона, очистка магнитов, замена фильтра тонкой очистки и прокладки, выставление уровня по температуре.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right sm:pl-4 pt-1">
-                    <span class="font-mono text-[16px] font-semibold text-[#111214] tabular-nums">от 2 500 ₽</span>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[15px] font-semibold text-[#111214] tabular-nums">от 2 500 ₽</span>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Замена масла и фильтров в вариаторе (CVT)"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
 
                 <!-- Row 03 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">03</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">03</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Замена масла и фильтров в классической АКПП
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
                       Частичная или полная замена жидкости с осмотром поддона, магнитов и состояния старого масла.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right sm:pl-4 pt-1">
-                    <span class="font-mono text-[16px] font-semibold text-[#111214] tabular-nums">от 2 500 ₽</span>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[15px] font-semibold text-[#111214] tabular-nums">от 2 500 ₽</span>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Замена масла и фильтров в классической АКПП"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
 
                 <!-- Row 04 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">04</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">04</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Установка дополнительного радиатора охлаждения
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
-                      Защита вариатора и АКПП от перегрева в краснодарских пробках и на трассе М-4. Комплект подбираем под конкретный автомобиль.
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
+                      Защита вариатора и АКПП от перегрева в краснодарских пробках и на трассе М-4. Комплект подбираем под модель авто.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right sm:pl-4 pt-1">
-                    <span class="font-mono text-[14px] font-medium text-[#111214]">по модели авто</span>
-                    <div class="font-mono text-[10.5px] text-[#787A80] mt-0.5 tabular-nums">работа от 1 000 ₽</div>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[13px] font-semibold text-[#111214]">по модели авто</span>
+                    <div class="font-mono text-[10px] text-[#787A80] mt-0.5 tabular-nums">работа от 1 000 ₽</div>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Установка дополнительного радиатора охлаждения вариатора"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
 
                 <!-- Row 05 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">05</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">05</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Ремонт и замена гидроблоков (включая ошибку P0868)
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
                       Разборка, ревизия соленоидов и клапана давления, устранение просадки давления и адаптация.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right sm:pl-4 pt-1">
-                    <span class="font-mono text-[13.5px] font-medium text-[#111214]">по результатам дефектовки</span>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[12.5px] font-medium text-[#111214]">по дефектовке</span>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Ремонт или замена гидроблока (ошибка давления / P0868)"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
 
                 <!-- Row 06 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">06</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">06</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Ремонт гидротрансформатора (ГДТ)
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
-                      Вскрытие, замена фрикционной накладки блокировки, сальников, точная центровка и проверка на герметичность.
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
+                      Вскрытие, замена фрикционной накладки блокировки, сальников, точная центровка и проверка герметичности.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right sm:pl-4 pt-1">
-                    <span class="font-mono text-[16px] font-semibold text-[#111214] tabular-nums">от 3 500 ₽</span>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[15px] font-semibold text-[#111214] tabular-nums">от 3 500 ₽</span>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Ремонт гидротрансформатора (ГДТ)"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
 
                 <!-- Row 07 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">07</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">07</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Капитальный ремонт вариаторов CVT, АКПП и DSG
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
-                      Конусы, стальной ремень, подшипники, масляный насос, пакеты фрикционов, мехатроник DSG 6/7. Работаем с японскими, корейскими, европейскими и китайскими марками (Nissan, Mitsubishi, Toyota, VAG, Chery, Haval, Omoda, Exeed и др.).
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
+                      Конусы, стальной ремень, подшипники, масляный насос, фрикционы, мехатроник DSG 6/7. Японские, корейские, европейские и китайские марки.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right sm:pl-4 pt-1">
-                    <span class="font-mono text-[13.5px] font-medium text-[#111214]">по результатам дефектовки</span>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[12.5px] font-medium text-[#111214]">по дефектовке</span>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Капитальный ремонт вариатора / АКПП / DSG"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
 
                 <!-- Row 08 -->
-                <div class="group py-6 grid grid-cols-12 gap-3 hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
-                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-1">08</div>
-                  <div class="col-span-10 sm:col-span-7">
-                    <div class="font-editorial text-[24px] font-semibold leading-tight text-[#111214]">
+                <div class="group py-5 grid grid-cols-12 gap-3 items-start hover:bg-[#F5F3EE] transition-colors sm:px-2 sm:-mx-2">
+                  <div class="col-span-2 sm:col-span-1 font-mono text-[12px] text-[#787A80] group-hover:text-[#C94112] pt-0.5">08</div>
+                  <div class="col-span-10 sm:col-span-6">
+                    <div class="text-[16px] font-semibold leading-snug text-[#111214]">
                       Сопутствующий ремонт автомобиля
                     </div>
-                    <p class="mt-1.5 text-[14px] leading-relaxed text-[#5C5E64]">
+                    <p class="mt-1 text-[13.5px] leading-relaxed text-[#5C5E64]">
                       Двигатель, ходовая часть, рулевые рейки, сцепление, генераторы, сход-развал и шиномонтаж — все работы в одном боксе.
                     </p>
                   </div>
-                  <div class="col-span-12 sm:col-span-4 sm:text-right sm:pl-4 pt-1">
-                    <span class="font-mono text-[13.5px] font-medium text-[#111214]">по результатам осмотра</span>
+                  <div class="col-span-7 sm:col-span-3 sm:text-right pt-0.5">
+                    <span class="font-mono text-[12.5px] font-medium text-[#111214]">по осмотру</span>
+                  </div>
+                  <div class="col-span-5 sm:col-span-2 text-right">
+                    <button
+                      type="button"
+                      data-book-service="Сопутствующий ремонт (двигатель / ходовая / сход-развал)"
+                      class="font-mono text-[11px] font-medium px-3 py-1.5 border border-[#D6D1C6] group-hover:border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                    >
+                      Записаться
+                    </button>
                   </div>
                 </div>
               </div>
@@ -634,26 +699,24 @@
 
     <!-- 05. DARK OBSIDIAN EXHIBITION: REAL WORKSHOP GALLERY & 3 PRINCIPLES -->
     <section id="workshop" class="bg-[#111214] text-[#F2EFE8] border-b border-[#27292F] scroll-mt-18">
-      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-18 lg:py-26">
-        <!-- Exhibition Header -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-10 border-b border-[#2A2C33]">
+      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-9 border-b border-[#2A2C33]">
           <div class="lg:col-span-7">
-            <div class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#F0BE00] font-medium mb-3">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#F0BE00] font-semibold mb-2.5">
               04 / Реальный цех на ул. Евдокии Бершанской, 345/6
             </div>
-            <h2 class="font-editorial text-[38px] sm:text-[50px] font-semibold leading-[1.02] tracking-[-0.02em] text-[#FBFBF8]">
-              Бокс, открытые агрегаты <em class="italic font-medium text-[#C8C5BC]">и точные замеры</em>
+            <h2 class="font-display text-[32px] sm:text-[40px] font-bold leading-[1.08] text-[#FBFBF8]">
+              Бокс, открытые агрегаты и точные замеры
             </h2>
           </div>
           <div class="lg:col-span-5 lg:self-end">
             <p class="text-[15px] leading-[1.68] text-[#A8AAB2]">
-              Ни одной постановочной фотографии. Все кадры сняты в нашем рабочем боксе — от разборки гидроблоков и замеров электронным штангенциркулем до сборки агрегатов на подъёмнике. Нажмите на снимок для просмотра в полном размере.
+              Ни одной постановочной фотографии. Все кадры сняты в нашем рабочем боксе — от разборки гидроблоков и замеров электронным штангенциркулем до сборки агрегатов на подъёмнике. Нажмите на снимок для просмотра альбома.
             </p>
           </div>
         </div>
 
-        <!-- Curated Museum Spread (6 Real Photos, Perfectly Aligned Heights) -->
-        <div class="mt-10 grid grid-cols-1 md:grid-cols-12 gap-5">
+        <div class="mt-9 grid grid-cols-1 md:grid-cols-12 gap-5">
           <!-- Row 1: 7 + 5 equal height -->
           <figure
             data-lightbox-src="./images/real/process-assembly.webp"
@@ -669,7 +732,7 @@
                 height="720"
               />
             </div>
-            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
+            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
               <span>Сборка планетарного узла КПП</span>
               <span class="text-[#F0BE00]">PLATE 01</span>
             </figcaption>
@@ -689,7 +752,7 @@
                 height="800"
               />
             </div>
-            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
+            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
               <span>Замер износа штангенциркулем</span>
               <span class="text-[#F0BE00]">PLATE 02</span>
             </figcaption>
@@ -710,7 +773,7 @@
                 height="800"
               />
             </div>
-            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
+            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
               <span>Стальной ремень и конусы CVT</span>
               <span class="text-[#7E818A]">03</span>
             </figcaption>
@@ -730,7 +793,7 @@
                 height="960"
               />
             </div>
-            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
+            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
               <span>Поддон, фильтры и гидроблок</span>
               <span class="text-[#7E818A]">04</span>
             </figcaption>
@@ -750,41 +813,41 @@
                 height="900"
               />
             </div>
-            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
+            <figcaption class="px-4 py-3 font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#D7D4CC] flex justify-between gap-2 border-t border-[#2A2C33]">
               <span>Агрегат CVT после сборки</span>
               <span class="text-[#7E818A]">05</span>
             </figcaption>
           </figure>
         </div>
 
-        <!-- 3 Honest Working Principles (Architectural Columns on Dark Ground) -->
+        <!-- 3 Honest Working Principles -->
         <div class="mt-14 pt-12 border-t border-[#2A2C33] grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-12">
           <div>
-            <div class="font-editorial text-[42px] font-medium leading-none text-[#F0BE00]">01</div>
-            <h3 class="mt-4 font-editorial text-[26px] font-semibold leading-tight text-[#FBFBF8]">
+            <div class="font-mono text-[26px] font-bold leading-none text-[#F0BE00]">01</div>
+            <h3 class="mt-4 text-[19px] font-semibold leading-snug text-[#FBFBF8]">
               Показываем поломку до начала ремонта
             </h3>
-            <p class="mt-3 text-[14.5px] leading-[1.68] text-[#A8AAB2]">
+            <p class="mt-2.5 text-[14.5px] leading-[1.68] text-[#A8AAB2]">
               Дефектуем узел при вас или отправляем подробные фото и видео. Вы лично видите состояние конусов, стружку на магнитах или клин клапана — без угадайки и лишних замен.
             </p>
           </div>
 
           <div class="md:border-l md:border-[#2A2C33] md:pl-8 lg:pl-12">
-            <div class="font-editorial text-[42px] font-medium leading-none text-[#F0BE00]">02</div>
-            <h3 class="mt-4 font-editorial text-[26px] font-semibold leading-tight text-[#FBFBF8]">
+            <div class="font-mono text-[26px] font-bold leading-none text-[#F0BE00]">02</div>
+            <h3 class="mt-4 text-[19px] font-semibold leading-snug text-[#FBFBF8]">
               Фиксируем цену и сроки на берегу
             </h3>
-            <p class="mt-3 text-[14.5px] leading-[1.68] text-[#A8AAB2]">
+            <p class="mt-2.5 text-[14.5px] leading-[1.68] text-[#A8AAB2]">
               Согласуем ведомость запчастей, итоговую сумму и день выдачи автомобиля до старта сборки. Если коробка исправна и достаточно замены масла — скажем об этом прямо.
             </p>
           </div>
 
           <div class="md:border-l md:border-[#2A2C33] md:pl-8 lg:pl-12">
-            <div class="font-editorial text-[42px] font-medium leading-none text-[#F0BE00]">03</div>
-            <h3 class="mt-4 font-editorial text-[26px] font-semibold leading-tight text-[#FBFBF8]">
+            <div class="font-mono text-[26px] font-bold leading-none text-[#F0BE00]">03</div>
+            <h3 class="mt-4 text-[19px] font-semibold leading-snug text-[#FBFBF8]">
               Учитываем климат и пробки Краснодара
             </h3>
-            <p class="mt-3 text-[14.5px] leading-[1.68] text-[#A8AAB2]">
+            <p class="mt-2.5 text-[14.5px] leading-[1.68] text-[#A8AAB2]">
               Летняя жара и заторы перегревают вариаторы быстрее трассового пробега. Проверяем систему охлаждения, ставим доп. радиаторы и даём честный регламент обслуживания.
             </p>
           </div>
@@ -794,14 +857,14 @@
 
     <!-- 06. EDITORIAL FEATURE SPREAD: CASE UNDER THE MICROSCOPE (P0868) -->
     <section id="case-study" class="bg-[#FBFBF8] border-b border-[#D6D1C6] scroll-mt-18">
-      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-10 border-b border-[#151618]">
+      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-22">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pb-9 border-b border-[#151618]">
           <div class="lg:col-span-8">
-            <div class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#C94112] font-medium mb-3">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold mb-2.5">
               Разбор под микроскопом · Реальный кейс из бокса
             </div>
-            <h2 class="font-editorial text-[36px] sm:text-[48px] font-semibold leading-[1.02] tracking-[-0.02em] text-[#111214]">
-              Ошибка <span class="font-mono text-[32px] sm:text-[40px] font-medium tracking-tight">P0868</span> на вариаторе: <em class="italic font-medium">от диагностики до доп. радиатора</em>
+            <h2 class="font-display text-[30px] sm:text-[38px] font-bold leading-[1.08] text-[#111214]">
+              Ошибка <span class="font-mono font-bold">P0868</span> на вариаторе: от диагностики до доп. радиатора
             </h2>
           </div>
           <div class="lg:col-span-4 lg:self-end flex lg:justify-end">
@@ -827,7 +890,6 @@
           </div>
         </div>
 
-        <!-- 4 Stage Tabs -->
         <div role="tablist" aria-label="Этапы ремонта ошибки P0868" class="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3">
           <button
             type="button"
@@ -836,8 +898,8 @@
             data-case-step="0"
             class="case-step-btn text-left p-4 border border-[#D6D1C6] bg-[#F5F3EE] hover:border-[#151618] cursor-pointer"
           >
-            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.14em] text-[#C94112]">ЭТАП 01</div>
-            <div class="mt-1 font-editorial text-[21px] font-semibold leading-tight">Приёмка и замер</div>
+            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.1em] text-[#C94112]">ЭТАП 01</div>
+            <div class="mt-1 text-[16px] font-semibold leading-snug">Приёмка и замер</div>
             <div class="case-step-meta mt-1 font-mono text-[10px] text-[#787A80]">Сканер · давление · пост</div>
           </button>
 
@@ -848,8 +910,8 @@
             data-case-step="1"
             class="case-step-btn text-left p-4 border border-[#D6D1C6] bg-[#F5F3EE] hover:border-[#151618] cursor-pointer"
           >
-            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.14em] text-[#C94112]">ЭТАП 02</div>
-            <div class="mt-1 font-editorial text-[21px] font-semibold leading-tight">Ревизия гидроблока</div>
+            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.1em] text-[#C94112]">ЭТАП 02</div>
+            <div class="mt-1 text-[16px] font-semibold leading-snug">Ревизия гидроблока</div>
             <div class="case-step-meta mt-1 font-mono text-[10px] text-[#787A80]">Клапаны · соленоиды</div>
           </button>
 
@@ -860,8 +922,8 @@
             data-case-step="2"
             class="case-step-btn text-left p-4 border border-[#D6D1C6] bg-[#F5F3EE] hover:border-[#151618] cursor-pointer"
           >
-            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.14em] text-[#C94112]">ЭТАП 03</div>
-            <div class="mt-1 font-editorial text-[21px] font-semibold leading-tight">Контроль выработки</div>
+            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.1em] text-[#C94112]">ЭТАП 03</div>
+            <div class="mt-1 text-[16px] font-semibold leading-snug">Контроль выработки</div>
             <div class="case-step-meta mt-1 font-mono text-[10px] text-[#787A80]">Штангенциркуль · конусы</div>
           </button>
 
@@ -872,13 +934,12 @@
             data-case-step="3"
             class="case-step-btn text-left p-4 border border-[#D6D1C6] bg-[#F5F3EE] hover:border-[#151618] cursor-pointer"
           >
-            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.14em] text-[#C94112]">ЭТАП 04</div>
-            <div class="mt-1 font-editorial text-[21px] font-semibold leading-tight">Сборка и охлаждение</div>
+            <div class="case-step-num font-mono text-[10.5px] font-semibold tracking-[0.1em] text-[#C94112]">ЭТАП 04</div>
+            <div class="mt-1 text-[16px] font-semibold leading-snug">Сборка и охлаждение</div>
             <div class="case-step-meta mt-1 font-mono text-[10px] text-[#787A80]">Верстак · доп. радиатор</div>
           </button>
         </div>
 
-        <!-- Editorial Spread: Large Plate (7 cols) + Engineering Breakdown (5 cols) -->
         <div class="mt-6 grid grid-cols-1 lg:grid-cols-12 border border-[#151618] bg-[#F5F3EE]">
           <figure
             id="case-plate-trigger"
@@ -896,7 +957,7 @@
                 height="900"
               />
             </div>
-            <figcaption class="px-4 py-3 bg-[#111214] text-[#DFDCD4] font-mono text-[10.5px] uppercase tracking-[0.11em] flex items-center justify-between gap-2">
+            <figcaption class="px-4 py-3 bg-[#111214] text-[#DFDCD4] font-mono text-[10.5px] uppercase tracking-[0.08em] flex items-center justify-between gap-2">
               <span id="case-photo-caption">Этап 01 · Пост подъёмника · первичная диагностика</span>
               <span class="text-[#F0BE00]">УВЕЛИЧИТЬ</span>
             </figcaption>
@@ -904,34 +965,33 @@
 
           <div class="lg:col-span-5 p-6 sm:p-8 lg:p-10 flex flex-col justify-between bg-[#FBFBF8]">
             <div>
-              <div id="case-stage-tag" class="font-mono text-[10.5px] uppercase tracking-[0.15em] text-[#C94112] font-semibold">
+              <div id="case-stage-tag" class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold">
                 ЭТАП 01 / ПРИЁМКА И СКАНЕР
               </div>
-              <h3 id="case-stage-title" class="mt-3 font-editorial text-[32px] sm:text-[36px] font-semibold leading-[1.06] text-[#111214]">
+              <h3 id="case-stage-title" class="mt-3 font-display text-[24px] sm:text-[26px] font-bold leading-[1.15] text-[#111214]">
                 Фиксация просадки давления и осмотр на подъёмнике
               </h3>
-              <p id="case-stage-desc" class="mt-4 text-[15.5px] leading-[1.7] text-[#2C2E33]">
-                Клиент обратился с периодическим Check Engine. Сканер показал активную ошибку P0868 — критически низкое вторичное давление в вариаторе. Прежде чем снимать агрегат, проверили уровень и состояние жидкости, температуру масла и утечки по контуру охлаждения.
+              <p id="case-stage-desc" class="mt-4 text-[15px] leading-[1.7] text-[#2C2E33]">
+                Клиент обратился с периодическим Check Engine. Сканер показал активную ошибку P0868 — критически низкое вторичное давление в вариаторе. Прежде чем снимать агрегат, проверили уровень и состояние жидкости, температуру масла и герметичность контура охлаждения.
               </p>
 
               <div class="mt-6 pt-5 border-t border-[#D6D1C6] grid grid-cols-2 gap-4">
                 <div>
-                  <div class="font-mono text-[9.5px] uppercase tracking-[0.14em] text-[#787A80]">Ключевой узел</div>
-                  <div id="case-spec-unit" class="mt-1 font-mono text-[12.5px] font-medium text-[#111214]">Вторичный контур CVT</div>
+                  <div class="font-mono text-[9.5px] uppercase tracking-[0.1em] text-[#787A80]">Ключевой узел</div>
+                  <div id="case-spec-unit" class="mt-1 font-mono text-[12px] font-medium text-[#111214]">Вторичный контур CVT</div>
                 </div>
                 <div class="border-l border-[#D6D1C6] pl-4">
-                  <div class="font-mono text-[9.5px] uppercase tracking-[0.14em] text-[#787A80]">Итог этапа</div>
-                  <div id="case-spec-result" class="mt-1 font-mono text-[12.5px] font-medium text-[#111214]">Подтверждён код P0868</div>
+                  <div class="font-mono text-[9.5px] uppercase tracking-[0.1em] text-[#787A80]">Итог этапа</div>
+                  <div id="case-spec-result" class="mt-1 font-mono text-[12px] font-medium text-[#111214]">Подтверждён код P0868</div>
                 </div>
               </div>
             </div>
 
             <div class="mt-8 pt-5 border-t border-[#151618] flex items-center justify-between gap-3">
-              <span class="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[#6E7077]">Похожий симптом?</span>
+              <span class="font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#6E7077]">Похожий симптом?</span>
               <button
                 type="button"
-                data-open-booking
-                data-prefill="Ошибка P0868 / падение давления масла или перегрев вариатора"
+                data-book-service="Ошибка P0868 / падение давления масла или перегрев вариатора"
                 class="bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[13px] font-semibold px-5 py-2.5 rounded-[2px] transition-colors cursor-pointer"
               >
                 Записаться на проверку
@@ -942,20 +1002,20 @@
       </div>
     </section>
 
-    <!-- 07. BESPOKE PRIVATE-CLIENT INVITATION BAND: 10% FOR GUESTS OF KRASNODAR KRAI -->
+    <!-- 07. ACCENT BAND: 10% FOR GUESTS OF KRASNODAR KRAI -->
     <section class="bg-[#EDE9E0] border-b border-[#151618]">
       <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-12 lg:py-16">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div class="lg:col-span-3 flex items-baseline gap-3 lg:border-r lg:border-[#C9C3B6] lg:pr-8">
-            <span class="font-editorial text-[76px] sm:text-[92px] font-semibold leading-[0.85] tracking-[-0.03em] text-[#111214]">−10%</span>
-            <span class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#C94112] font-semibold">На работы</span>
+            <span class="font-mono text-[56px] sm:text-[68px] font-bold leading-none tracking-[-0.04em] text-[#111214]">−10%</span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#C94112] font-semibold">На работы</span>
           </div>
 
           <div class="lg:col-span-6">
-            <div class="font-mono text-[10.5px] uppercase tracking-[0.15em] text-[#5C5E64] mb-2">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#5C5E64] mb-2">
               05 / Помощь в дороге · Гостям Краснодарского края
             </div>
-            <h2 class="font-editorial text-[32px] sm:text-[38px] font-semibold leading-[1.06] text-[#111214]">
+            <h2 class="font-display text-[26px] sm:text-[30px] font-bold leading-[1.12] text-[#111214]">
               Если коробка подвела по дороге к морю или в командировке
             </h2>
             <p class="mt-3 text-[15px] leading-[1.65] text-[#3B3D42]">
@@ -966,15 +1026,14 @@
           <div class="lg:col-span-3 flex flex-col gap-3">
             <button
               type="button"
-              data-open-booking
-              data-prefill="Гость Краснодарского края — нужна помощь и скидка 10% на ремонт АКПП/вариатора"
+              data-book-service="Гость Краснодарского края — скидка 10% на ремонт АКПП / вариатора"
               class="w-full bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[14px] font-semibold py-3.5 px-5 rounded-[2px] transition-colors cursor-pointer"
             >
               Записаться со скидкой 10%
             </button>
             <a
               href="tel:+79183131912"
-              class="w-full text-center border border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] font-mono text-[13px] font-medium py-3 px-4 rounded-[2px] transition-colors tabular-nums"
+              class="w-full text-center border border-[#111214] hover:bg-[#111214] hover:text-[#FBFBF8] font-mono text-[13px] font-semibold py-3 px-4 rounded-[2px] transition-colors tabular-nums"
             >
               +7 (918) 313-19-12
             </a>
@@ -983,22 +1042,22 @@
       </div>
     </section>
 
-    <!-- 07. REAL VERIFIED CASES & REVIEWS (EDITORIAL MONOGRAPH SPREAD) -->
+    <!-- 08. REAL VERIFIED CASES & REVIEWS -->
     <section id="reviews" class="border-b border-[#D6D1C6] bg-[#F5F3EE] scroll-mt-18">
-      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-10 border-b border-[#151618]">
+      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-22">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-9 border-b border-[#151618]">
           <div>
-            <div class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#C94112] font-medium mb-3">
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold mb-2.5">
               06 / Проверенные обращения с Яндекс Карт
             </div>
-            <h2 class="font-editorial text-[36px] sm:text-[48px] font-semibold leading-[1.02] tracking-[-0.02em] text-[#111214]">
-              Реальные кейсы <em class="italic font-medium">и отзывы клиентов</em>
+            <h2 class="font-display text-[30px] sm:text-[38px] font-bold leading-[1.08] text-[#111214]">
+              Реальные кейсы и отзывы клиентов
             </h2>
           </div>
 
           <div class="flex flex-wrap items-center gap-4">
             <div class="border border-[#151618] bg-[#FBFBF8] px-4 py-2.5 font-mono text-[11.5px] text-[#111214]">
-              <span class="font-semibold">4.6 ★</span>
+              <span class="font-bold">4.6 ★</span>
               <span class="text-[#9A9C9F] mx-2">/</span>
               <span>93% по ремонту</span>
               <span class="text-[#9A9C9F] mx-2">/</span>
@@ -1016,29 +1075,28 @@
           </div>
         </div>
 
-        <!-- 3-Column Editorial Monograph Cases -->
         <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-0 lg:divide-x divide-[#D6D1C6]">
           <!-- Case 01 -->
           <article class="lg:pr-10 flex flex-col justify-between">
             <div>
               <div class="flex items-baseline justify-between pb-4 border-b border-[#D6D1C6]">
-                <span class="font-editorial text-[40px] font-medium leading-none text-[#111214]">01</span>
+                <span class="font-mono text-[24px] font-bold leading-none text-[#111214]">01</span>
                 <span class="font-mono text-[11px] text-[#5C5E64]">5.0 ★ · Яндекс Карты</span>
               </div>
 
-              <h3 class="mt-5 font-editorial text-[30px] font-semibold leading-[1.08] text-[#111214]">
+              <h3 class="mt-5 font-display text-[22px] font-bold leading-snug text-[#111214]">
                 Mitsubishi Lancer X
               </h3>
-              <div class="mt-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-[#C94112]">
+              <div class="mt-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-[#C94112]">
                 Шум в вариаторе · ремонт за выходные
               </div>
 
-              <p class="mt-5 text-[15px] leading-[1.7] text-[#2C2E33]">
+              <p class="mt-4 text-[14.5px] leading-[1.7] text-[#2C2E33]">
                 Появился шум в коробке, когда автомобиль был срочно нужен для работы. Мастер Тимофей оперативно выявил причину и пошёл навстречу — вариатор отремонтировали прямо за выходные. Клиент отдельно поблагодарил мастеров Тимофея и Норика за честную цену без накруток и дельные советы по дальнейшему обслуживанию.
               </p>
             </div>
 
-            <div class="mt-8 pt-4 border-t border-[#D6D1C6] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.1em] text-[#6E7077]">
+            <div class="mt-7 pt-4 border-t border-[#D6D1C6] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.06em] text-[#6E7077]">
               <span>Александр Н.</span>
               <span>Мастера: Тимофей, Норик</span>
             </div>
@@ -1048,23 +1106,23 @@
           <article class="lg:px-10 flex flex-col justify-between pt-8 lg:pt-0 border-t lg:border-t-0 border-[#D6D1C6]">
             <div>
               <div class="flex items-baseline justify-between pb-4 border-b border-[#D6D1C6]">
-                <span class="font-editorial text-[40px] font-medium leading-none text-[#111214]">02</span>
+                <span class="font-mono text-[24px] font-bold leading-none text-[#111214]">02</span>
                 <span class="font-mono text-[11px] text-[#5C5E64]">5.0 ★ · Яндекс Карты</span>
               </div>
 
-              <h3 class="mt-5 font-editorial text-[30px] font-semibold leading-[1.08] text-[#111214]">
+              <h3 class="mt-5 font-display text-[22px] font-bold leading-snug text-[#111214]">
                 Chery Tiggo 7 Pro
               </h3>
-              <div class="mt-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-[#C94112]">
+              <div class="mt-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-[#C94112]">
                 Пробег 130 000 км · восстановление CVT
               </div>
 
-              <p class="mt-5 text-[15px] leading-[1.7] text-[#2C2E33]">
+              <p class="mt-4 text-[14.5px] leading-[1.7] text-[#2C2E33]">
                 Владелец приехал по рекомендации после появления сбоев в работе вариатора на пробеге 130 тыс. км. Выполнили дефектовку и аккуратное восстановление агрегата в сжатый срок. После ремонта автомобиль вернул плавный ход, клиент отметил скорость и чистоту исполнения работ.
               </p>
             </div>
 
-            <div class="mt-8 pt-4 border-t border-[#D6D1C6] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.1em] text-[#6E7077]">
+            <div class="mt-7 pt-4 border-t border-[#D6D1C6] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.06em] text-[#6E7077]">
               <span>Николай Ч.</span>
               <span>Пробег: 130 000 км</span>
             </div>
@@ -1074,23 +1132,23 @@
           <article class="lg:pl-10 flex flex-col justify-between pt-8 lg:pt-0 border-t lg:border-t-0 border-[#D6D1C6]">
             <div>
               <div class="flex items-baseline justify-between pb-4 border-b border-[#D6D1C6]">
-                <span class="font-editorial text-[40px] font-medium leading-none text-[#111214]">03</span>
+                <span class="font-mono text-[24px] font-bold leading-none text-[#111214]">03</span>
                 <span class="font-mono text-[11px] text-[#5C5E64]">5.0 ★ · Яндекс Карты</span>
               </div>
 
-              <h3 class="mt-5 font-editorial text-[30px] font-semibold leading-[1.08] text-[#111214]">
+              <h3 class="mt-5 font-display text-[22px] font-bold leading-snug text-[#111214]">
                 Ошибка P0868 и перегрев
               </h3>
-              <div class="mt-1.5 font-mono text-[11px] uppercase tracking-[0.1em] text-[#C94112]">
+              <div class="mt-1.5 font-mono text-[11px] uppercase tracking-[0.06em] text-[#C94112]">
                 Гидроблок · масло · доп. радиатор
               </div>
 
-              <p class="mt-5 text-[15px] leading-[1.7] text-[#2C2E33]">
+              <p class="mt-4 text-[14.5px] leading-[1.7] text-[#2C2E33]">
                 Периодически загорался Check Engine. Диагностика показала низкое давление масла в вариаторе (ошибка 868). Заменили гидроблок, фильтры и трансмиссионную жидкость — ошибка ушла полностью. Дополнительно установили выносной радиатор охлаждения к жаркому краснодарскому лету.
               </p>
             </div>
 
-            <div class="mt-8 pt-4 border-t border-[#D6D1C6] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.1em] text-[#6E7077]">
+            <div class="mt-7 pt-4 border-t border-[#D6D1C6] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.06em] text-[#6E7077]">
               <span>Владимир С.</span>
               <span>Код ошибки: P0868</span>
             </div>
@@ -1099,112 +1157,308 @@
       </div>
     </section>
 
-    <!-- 08. ARCHITECTURAL CONCIERGE DESK: EXTERIOR, CONTACTS, MAP & STATIONERY FORM -->
-    <section id="contacts" class="bg-[#FBFBF8] scroll-mt-18">
-      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-24">
-        <div class="pb-10 border-b border-[#151618] grid grid-cols-1 lg:grid-cols-12 gap-6">
-          <div class="lg:col-span-7">
-            <div class="font-mono text-[10.5px] uppercase tracking-[0.16em] text-[#C94112] font-medium mb-3">
-              07 / Как доехать и записаться
+    <!-- 09. QUICK BOOKING SECTION (PROSTOSERVIS WORKFLOW & ARCHITECTURE) -->
+    <section id="booking" class="border-b border-[#D6D1C6] bg-[#FBFBF8] scroll-mt-18">
+      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-22">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 pb-9 border-b border-[#151618]">
+          <div>
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold mb-2.5">
+              07 / Запись на диагностику или подъёмник
             </div>
-            <h2 class="font-editorial text-[36px] sm:text-[48px] font-semibold leading-[1.02] tracking-[-0.02em] text-[#111214]">
-              ул. Евдокии Бершанской, <em class="italic font-medium">345/6</em>
+            <h2 class="font-display text-[30px] sm:text-[38px] font-bold leading-[1.08] text-[#111214]">
+              Оставить заявку или написать мастеру
             </h2>
           </div>
-          <div class="lg:col-span-5 lg:self-end">
-            <p class="text-[15px] leading-[1.65] text-[#4D4F54]">
-              Карасунский округ, Пашковский. Ориентир при заезде — кирпичный бокс с жёлтой вывеской «СТО» и удобной парковкой перед воротами.
-            </p>
+          <div class="font-mono text-[11.5px] text-[#5C5E64]">
+            3 поля · Телефон, WhatsApp или Telegram
           </div>
         </div>
 
-        <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
-          <!-- Left 5 cols: Exterior Plate + Contact Specs + Navigator -->
-          <div class="lg:col-span-5 flex flex-col gap-7">
-            <figure
-              data-lightbox-src="./images/real/exterior.webp"
-              data-lightbox-caption="Фасад и въезд в сервис Вариатор Краснодар · ул. Евдокии Бершанской, 345/6 (вывеска СТО)"
-              class="photo-plate border border-[#151618] bg-[#111214] cursor-zoom-in"
-            >
-              <div class="aspect-[4/3] w-full overflow-hidden">
-                <img
-                  src="./images/real/exterior.webp"
-                  alt="Фасад и въезд в автосервис Вариатор Краснодар на ул. Евдокии Бершанской, 345/6"
-                  loading="lazy"
-                  width="1200"
-                  height="900"
+        <div class="mt-9 booking-grid">
+          <!-- Left: Form & Structured Success Output -->
+          <div class="booking-form-wrap">
+            <form class="booking-form" id="booking-form" novalidate>
+              <div class="field">
+                <label class="field-label" for="booking-service">
+                  <span>Что случилось или какая услуга нужна</span>
+                  <span class="field-optional">Необязательно</span>
+                </label>
+                <input
+                  type="text"
+                  id="booking-service"
+                  name="service"
+                  class="field-input"
+                  placeholder="Например: замена масла CVT, ошибка P0868, пинки на горячую"
+                  autocomplete="off"
                 />
               </div>
-              <figcaption class="px-4 py-2.5 font-mono text-[10.5px] uppercase tracking-[0.11em] text-[#DFDCD4] flex items-center justify-between gap-2">
-                <span>Фасад · ориентир вывеска «СТО»</span>
-                <span class="text-[#F0BE00]">345/6</span>
-              </figcaption>
-            </figure>
 
-            <!-- Refined Contact Ledger -->
-            <div class="border-t border-[#151618] divide-y divide-[#D6D1C6]">
-              <div class="py-4">
-                <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80]">Адрес и заезд</div>
-                <div class="mt-1 text-[16px] font-semibold text-[#111214]">г. Краснодар, ул. Евдокии Бершанской, 345/6</div>
-                <p class="mt-1.5 text-[13.5px] leading-relaxed text-[#5C5E64]">
-                  Пашковский район — удобный заезд с ул. Е. Бершанской и со стороны трассы М-4 (Восточный обход). Ориентир — кирпичный бокс с жёлтой вывеской «СТО», своя парковка перед воротами.
-                </p>
-                <div class="mt-2.5 flex items-center justify-between gap-2">
-                  <span class="font-mono text-[12px] text-[#5C5E64] tabular-nums">45.034738, 39.130524</span>
-                  <button
-                    id="copy-coords-btn"
-                    type="button"
-                    class="font-mono text-[10px] uppercase tracking-[0.12em] px-2.5 py-1 border border-[#C9C3B6] hover:border-[#111214] text-[#111214] cursor-pointer transition-colors"
-                  >
-                    Копировать
-                  </button>
+              <div class="field">
+                <label class="field-label" for="booking-car">
+                  <span>Марка и модель авто</span>
+                  <span class="field-optional">Обязательно</span>
+                </label>
+                <input
+                  type="text"
+                  id="booking-car"
+                  name="car"
+                  class="field-input"
+                  placeholder="Например: Mitsubishi Lancer X, Nissan Qashqai, Chery Tiggo 7 Pro"
+                  required
+                />
+                <span class="field-error" id="booking-car-error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <label class="field-label" for="booking-phone">
+                  <span>Телефон</span>
+                  <span class="field-optional">Обязательно</span>
+                </label>
+                <input
+                  type="tel"
+                  id="booking-phone"
+                  name="phone"
+                  class="field-input font-mono tabular-nums"
+                  placeholder="+7 (___) ___-__-__"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  required
+                />
+                <span class="field-error" id="booking-phone-error" role="alert"></span>
+              </div>
+
+              <div class="field">
+                <span class="field-label">
+                  <span>Как удобнее получить ответ</span>
+                  <span class="field-optional">Выбор канала</span>
+                </span>
+                <div class="channel-picker" role="radiogroup" aria-label="Предпочтительный канал связи">
+                  <div class="channel-option">
+                    <input type="radio" id="ch-call" name="channel" value="Звонок" checked />
+                    <label for="ch-call">Звонок</label>
+                  </div>
+                  <div class="channel-option">
+                    <input type="radio" id="ch-wa" name="channel" value="WhatsApp" />
+                    <label for="ch-wa">WhatsApp</label>
+                  </div>
+                  <div class="channel-option">
+                    <input type="radio" id="ch-tg" name="channel" value="Telegram" />
+                    <label for="ch-tg">Telegram</label>
+                  </div>
                 </div>
               </div>
 
-              <div class="py-4 flex flex-wrap items-center justify-between gap-3">
-                <div>
-                  <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80]">Телефон и мессенджеры</div>
-                  <a
-                    href="tel:+79183131912"
-                    class="mt-1 block font-mono text-[20px] font-medium tabular-nums text-[#111214] hover:text-[#C94112] transition-colors"
-                  >
-                    +7 (918) 313-19-12
-                  </a>
+              <div class="flex flex-wrap items-center gap-4 pt-1">
+                <button
+                  type="submit"
+                  class="bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[14px] font-semibold px-7 py-3.5 rounded-[2px] transition-colors cursor-pointer"
+                >
+                  Сформировать заявку
+                </button>
+                <p class="text-[12.5px] text-[#6E7077] max-w-[34ch] leading-snug">
+                  Уточним симптомы, сориентируем по цене и подберём ближайшее свободное окно.
+                </p>
+              </div>
+            </form>
+
+            <!-- Success State (Matching prostoservis: WhatsApp, Telegram, Call, Copy Text, Reset) -->
+            <div class="form-success" id="booking-success" aria-live="polite">
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold mb-1.5">
+                Готово к отправке
+              </div>
+              <h3 class="text-[21px] font-bold text-[#111214] mb-2">Заявка сформирована</h3>
+              <p class="text-[14.5px] leading-[1.6] text-[#3B3D42] mb-5" id="booking-success-summary"></p>
+
+              <div class="flex flex-wrap gap-2.5 mb-4">
+                <a
+                  href="https://wa.me/79183131912"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="booking-wa-link"
+                  class="bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[13.5px] font-semibold px-5 py-3 rounded-[2px] transition-colors"
+                >
+                  Отправить в WhatsApp
+                </a>
+                <a
+                  href="https://t.me/+79183131912"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  id="booking-tg-link"
+                  class="bg-[#111214] hover:bg-[#27292F] text-[#FBFBF8] text-[13.5px] font-semibold px-5 py-3 rounded-[2px] transition-colors"
+                >
+                  Открыть Telegram
+                </a>
+                <a
+                  href="tel:+79183131912"
+                  class="border border-[#151618] hover:bg-[#111214] hover:text-[#FBFBF8] font-mono text-[13px] font-semibold px-4 py-3 rounded-[2px] transition-colors tabular-nums"
+                >
+                  Позвонить +7 918 313-19-12
+                </a>
+              </div>
+
+              <div class="flex flex-wrap gap-2.5 pt-3 border-t border-[#D6D1C6]">
+                <button
+                  type="button"
+                  id="booking-copy-btn"
+                  class="font-mono text-[11.5px] font-medium px-3.5 py-2 border border-[#151618] bg-[#FBFBF8] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors cursor-pointer"
+                >
+                  Скопировать текст
+                </button>
+                <button
+                  type="button"
+                  id="booking-reset"
+                  class="font-mono text-[11.5px] font-medium px-3.5 py-2 text-[#5C5E64] hover:text-[#111214] underline cursor-pointer"
+                >
+                  Изменить заявку
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Dark Obsidian Direct-Contact Column (Matching prostoservis) -->
+          <aside class="booking-direct">
+            <div>
+              <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#9A9CA5]">
+                Прямая связь с мастером
+              </div>
+              <a href="tel:+79183131912" class="direct-phone-link tabular-nums">+7 (918) 313-19-12</a>
+              <p class="mt-4 text-[14px] leading-[1.6] text-[#C4C6CE]">
+                Позвоните или напишите в мессенджер — скиньте VIN, код ошибки или короткое описание симптомов, быстро сориентируем по стоимости и срокам.
+              </p>
+
+              <div class="mt-6 pt-5 border-t border-[#27292F]">
+                <div class="font-mono text-[10.5px] uppercase tracking-[0.1em] text-[#8E9199] mb-3">
+                  Написать напрямую
                 </div>
-                <div class="flex items-center gap-2">
+                <div class="grid gap-2.5">
                   <a
                     href="https://wa.me/79183131912"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="font-mono text-[10.5px] uppercase tracking-[0.12em] px-3 py-2 border border-[#151618] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors shrink-0"
+                    class="direct-messenger-row"
                   >
-                    WhatsApp
+                    <span class="inline-flex items-center gap-2.5">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="text-[#F0BE00] shrink-0" aria-hidden="true">
+                        <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.6 14.2c-.2.7-1.3 1.3-1.8 1.4-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.7-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1 0-1.5.8-2.2 1-2.5.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5.2.6.8 2.1.9 2.2.1.2.1.4 0 .6-.1.2-.2.3-.3.5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1.3.1 1.8.8 2.1 1 .3.2.5.2.6.4.1.2.1.9-.1 1.6z"/>
+                      </svg>
+                      <span>WhatsApp</span>
+                    </span>
+                    <span class="font-mono text-[11px] font-normal text-[#9A9CA5]">Открыть чат →</span>
                   </a>
+
                   <a
                     href="https://t.me/+79183131912"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="font-mono text-[10.5px] uppercase tracking-[0.12em] px-3 py-2 border border-[#151618] hover:bg-[#111214] hover:text-[#FBFBF8] transition-colors shrink-0"
+                    class="direct-messenger-row"
                   >
-                    Telegram
+                    <span class="inline-flex items-center gap-2.5">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" class="text-[#F0BE00] shrink-0" aria-hidden="true">
+                        <path d="M21.8 4.2c-.3-.3-.8-.3-1.3-.1L2.6 11.2c-.6.2-.9.6-.9 1.1 0 .5.3.9.9 1.1l4.4 1.4 1.7 5.3c.2.5.6.8 1.1.8.4 0 .8-.2 1.1-.5l2.5-2.5 4.4 3.2c.3.2.7.3 1 .3.6 0 1.1-.4 1.3-1.1l2.8-14.9c.1-.5 0-1-.1-1.2zM9.7 15.1l-.4 3.2-1.1-3.5 9.6-6.9-8.1 7.2z"/>
+                      </svg>
+                      <span>Telegram</span>
+                    </span>
+                    <span class="font-mono text-[11px] font-normal text-[#9A9CA5]">Открыть чат →</span>
                   </a>
                 </div>
+              </div>
+            </div>
+
+            <div class="mt-6 pt-5 border-t border-[#27292F] grid gap-2 text-[13.5px]">
+              <div class="flex justify-between gap-3">
+                <span class="text-[#8E9199]">График</span>
+                <span class="font-mono text-[#FBFBF8]">Ежедневно 09:00–18:00</span>
+              </div>
+              <div class="flex justify-between gap-3">
+                <span class="text-[#8E9199]">Адрес</span>
+                <span class="text-[#FBFBF8] text-right">ул. Е. Бершанской, 345/6</span>
+              </div>
+              <div class="flex justify-between gap-3">
+                <span class="text-[#8E9199]">Оплата</span>
+                <span class="text-[#FBFBF8] text-right">Карта, СБП, QR, нал, безнал</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. MAP, FACADE & DIRECTIONS -->
+    <section id="contacts" class="bg-[#F5F3EE] scroll-mt-18">
+      <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-16 lg:py-22">
+        <div class="pb-9 border-b border-[#151618] flex flex-col lg:flex-row lg:items-end justify-between gap-4">
+          <div>
+            <div class="font-mono text-[10.5px] uppercase tracking-[0.12em] text-[#C94112] font-semibold mb-2.5">
+              08 / Проезд и контакты
+            </div>
+            <h2 class="font-display text-[30px] sm:text-[38px] font-bold leading-[1.08] text-[#111214]">
+              Как доехать до бокса на ул. Евдокии Бершанской, 345/6
+            </h2>
+          </div>
+          <div class="font-mono text-[12px] text-[#5C5E64] tabular-nums">45.034738, 39.130524</div>
+        </div>
+
+        <div class="mt-9 grid grid-cols-1 lg:grid-cols-12 border border-[#151618] bg-[#FBFBF8]">
+          <!-- Left 7 cols: Full-Height Yandex Map Widget -->
+          <div class="lg:col-span-7 flex flex-col lg:border-r border-[#151618]">
+            <div class="px-4 py-2.5 bg-[#111214] text-[#DFDCD4] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.08em]">
+              <span>Карта проезда · Яндекс Карты</span>
+              <a
+                href="https://yandex.ru/maps/org/variator_krasnodar/47801630383/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-[#F0BE00] hover:underline"
+              >
+                Открыть карточку →
+              </a>
+            </div>
+            <div class="w-full min-h-[340px] lg:flex-1 bg-[#EDE9E0]">
+              <iframe
+                title="Вариатор Краснодар на Яндекс Картах — ул. Евдокии Бершанской, 345/6"
+                src="https://yandex.ru/map-widget/v1/?ll=39.130524%2C45.034738&z=16&pt=39.130524,45.034738,pm2rdm"
+                width="100%"
+                height="100%"
+                frameborder="0"
+                loading="lazy"
+                allowfullscreen="true"
+                class="block w-full h-[340px] lg:h-full lg:min-h-[480px]"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Right 5 cols: Details + Exterior Thumbnail + Navigator & 2GIS -->
+          <div class="lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div class="divide-y divide-[#D6D1C6]">
+              <div class="pb-4">
+                <div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80]">Адрес и заезд</div>
+                <div class="mt-1 text-[16px] font-semibold text-[#111214]">г. Краснодар, ул. Евдокии Бершанской, 345/6</div>
+                <p class="mt-1.5 text-[13.5px] leading-relaxed text-[#5C5E64]">
+                  Пашковский район — удобный заезд с ул. Е. Бершанской и со стороны трассы М-4 (Восточный обход). Своя парковка прямо перед воротами.
+                </p>
+                <button
+                  id="copy-coords-btn"
+                  type="button"
+                  class="mt-2.5 inline-flex items-center gap-2 font-mono text-[11px] px-3 py-1.5 bg-[#F5F3EE] border border-[#D6D1C6] hover:border-[#111214] text-[#111214] cursor-pointer transition-colors"
+                >
+                  <span>45.034738, 39.130524</span>
+                  <span class="text-[#C94112]">· Скопировать</span>
+                </button>
               </div>
 
               <div class="py-4 flex items-baseline justify-between gap-4">
                 <div>
-                  <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80]">Режим работы</div>
+                  <div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80]">Режим работы</div>
                   <div class="mt-1 text-[15px] font-semibold text-[#111214]">Ежедневно, без выходных</div>
                   <div id="live-hours-contacts" class="mt-1 inline-flex items-center gap-1.5 font-mono text-[11px] text-[#4D4F54]">
                     <span id="live-hours-contacts-dot" class="w-1.5 h-1.5 bg-[#59B374]"></span>
                     <span id="live-hours-contacts-text">09:00–18:00 по Краснодару</span>
                   </div>
                 </div>
-                <div class="font-mono text-[15px] font-medium tabular-nums text-[#111214]">09:00–18:00</div>
+                <div class="font-mono text-[15px] font-semibold tabular-nums text-[#111214]">09:00–18:00</div>
               </div>
 
               <div class="py-4">
-                <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#787A80] mb-2.5">Комфорт и оплата</div>
+                <div class="font-mono text-[10px] uppercase tracking-[0.1em] text-[#787A80] mb-2.5">Комфорт и оплата</div>
                 <div class="flex flex-wrap gap-1.5 font-mono text-[10.5px] text-[#26282C]">
                   <span class="px-2.5 py-1 bg-[#F5F3EE] border border-[#D6D1C6]">Своя парковка</span>
                   <span class="px-2.5 py-1 bg-[#F5F3EE] border border-[#D6D1C6]">Wi-Fi</span>
@@ -1215,12 +1469,34 @@
               </div>
             </div>
 
+            <!-- Clickable Exterior Reference Card -->
+            <figure
+              data-lightbox-src="./images/real/exterior.webp"
+              data-lightbox-caption="Фасад и въезд в сервис Вариатор Краснодар · ул. Евдокии Бершанской, 345/6 (вывеска СТО)"
+              class="photo-plate flex items-center gap-4 p-3 border border-[#D6D1C6] hover:border-[#111214] bg-[#F5F3EE] cursor-zoom-in transition-colors"
+            >
+              <div class="w-24 h-20 shrink-0 overflow-hidden border border-[#151618]">
+                <img
+                  src="./images/real/exterior.webp"
+                  alt="Фасад и въезд в автосервис Вариатор Краснодар на ул. Евдокии Бершанской, 345/6"
+                  loading="lazy"
+                  width="1200"
+                  height="900"
+                />
+              </div>
+              <figcaption class="text-[13px] leading-snug text-[#4D4F54]">
+                <strong class="block text-[13.5px] text-[#111214] mb-1">Ориентир на месте (нажмите)</strong>
+                Кирпичное здание с жёлтой вывеской «СТО · Замена масла» и воротами бокса.
+              </figcaption>
+            </figure>
+
+            <!-- Yandex Navigator + 2GIS Buttons -->
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <a
                 href="https://yandex.ru/maps/?rtext=~45.034738,39.130524"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center justify-center gap-2 bg-[#111214] hover:bg-[#C94112] text-[#FBFBF8] text-[13.5px] font-semibold py-4 px-4 rounded-[2px] transition-colors"
+                class="inline-flex items-center justify-center gap-2 bg-[#111214] hover:bg-[#C94112] text-[#FBFBF8] text-[13.5px] font-semibold py-3.5 px-4 rounded-[2px] transition-colors"
               >
                 <span>Яндекс Навигатор</span>
                 <span aria-hidden="true" class="font-mono text-sm">→</span>
@@ -1229,149 +1505,11 @@
                 href="https://2gis.ru/krasnodar/geo/39.130524,45.034738"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="inline-flex items-center justify-center gap-2 bg-[#F5F3EE] hover:bg-[#111214] text-[#111214] hover:text-[#FBFBF8] border border-[#111214] text-[13.5px] font-semibold py-4 px-4 rounded-[2px] transition-colors"
+                class="inline-flex items-center justify-center gap-2 bg-[#F5F3EE] hover:bg-[#111214] text-[#111214] hover:text-[#FBFBF8] border border-[#111214] text-[13.5px] font-semibold py-3.5 px-4 rounded-[2px] transition-colors"
               >
                 <span>Открыть в 2ГИС</span>
                 <span aria-hidden="true" class="font-mono text-sm">→</span>
               </a>
-            </div>
-          </div>
-
-          <!-- Right 7 cols: Yandex Map Widget + Tailored Stationery Booking Form -->
-          <div class="lg:col-span-7 flex flex-col gap-8">
-            <div class="border border-[#151618] bg-[#EDE9E0]">
-              <div class="px-4 py-2.5 bg-[#111214] text-[#DFDCD4] flex items-center justify-between font-mono text-[10.5px] uppercase tracking-[0.12em]">
-                <span>Карта проезда · Яндекс Карты</span>
-                <a
-                  href="https://yandex.ru/maps/org/variator_krasnodar/47801630383/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="text-[#F0BE00] hover:underline"
-                >
-                  Открыть карточку →
-                </a>
-              </div>
-              <div class="w-full h-[310px] sm:h-[350px]">
-                <iframe
-                  title="Вариатор Краснодар на Яндекс Картах — ул. Евдокии Бершанской, 345/6"
-                  src="https://yandex.ru/map-widget/v1/?ll=39.130524%2C45.034738&z=16&pt=39.130524,45.034738,pm2rdm"
-                  width="100%"
-                  height="100%"
-                  frameborder="0"
-                  loading="lazy"
-                  allowfullscreen="true"
-                  class="block w-full h-full"
-                ></iframe>
-              </div>
-            </div>
-
-            <!-- Tailored Stationery 3-Field Form -->
-            <div class="bg-[#F5F3EE] border border-[#151618] p-6 sm:p-9">
-              <div class="flex flex-wrap items-baseline justify-between gap-2 pb-5 border-b border-[#D6D1C6]">
-                <div>
-                  <div class="font-mono text-[10px] uppercase tracking-[0.15em] text-[#C94112] font-medium">
-                    Предварительная запись
-                  </div>
-                  <h3 class="mt-1 font-editorial text-[30px] font-semibold leading-tight text-[#111214]">
-                    Записаться на диагностику или обслуживание
-                  </h3>
-                </div>
-                <span class="font-mono text-[10px] uppercase tracking-[0.12em] text-[#787A80]">3 поля · без спама</span>
-              </div>
-
-              <form id="contact-booking-form" class="mt-6 space-y-6" novalidate>
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                  <div>
-                    <label for="contact-car" class="block font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C5E64]">
-                      Марка и модель авто <span class="text-[#C94112]">*</span>
-                    </label>
-                    <input
-                      id="contact-car"
-                      name="car"
-                      type="text"
-                      required
-                      placeholder="Nissan Qashqai / Chery Tiggo 7 Pro"
-                      class="stationery-input"
-                    />
-                  </div>
-                  <div>
-                    <label for="contact-phone" class="block font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C5E64]">
-                      Телефон <span class="text-[#C94112]">*</span>
-                    </label>
-                    <input
-                      id="contact-phone"
-                      name="phone"
-                      type="tel"
-                      inputmode="tel"
-                      required
-                      placeholder="+7 (___) ___-__-__"
-                      class="stationery-input font-mono tabular-nums"
-                    />
-                  </div>
-                </div>
-
-                <div>
-                  <label for="contact-issue" class="block font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C5E64]">
-                    Коротко о проблеме или задаче
-                  </label>
-                  <textarea
-                    id="contact-issue"
-                    name="issue"
-                    rows="2"
-                    placeholder="Пинки на горячую, ошибка P0868, гул или плановая замена масла"
-                    class="stationery-input resize-y"
-                  ></textarea>
-                </div>
-
-                <p id="contact-form-error" class="hidden font-mono text-[12px] text-[#C94112]"></p>
-
-                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
-                  <button
-                    type="submit"
-                    class="bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[14px] font-semibold px-7 py-4 rounded-[2px] transition-colors cursor-pointer"
-                  >
-                    Отправить заявку мастеру
-                  </button>
-                  <span class="text-[13px] text-[#5C5E64]">
-                    Прямой номер бокса: <a href="tel:+79183131912" class="font-mono font-medium text-[#111214] hover:text-[#C94112]">+7 (918) 313-19-12</a>
-                  </span>
-                </div>
-              </form>
-
-              <!-- Confirmation View -->
-              <div id="contact-booking-success" class="hidden mt-6 p-6 bg-[#FBFBF8] border border-[#151618]">
-                <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#C94112] font-semibold">
-                  Заявка подготовлена
-                </div>
-                <div id="contact-summary-line" class="mt-1.5 font-editorial text-[26px] font-semibold text-[#111214]"></div>
-                <p class="mt-2 text-[14.5px] text-[#4D4F54] leading-relaxed">
-                  Передайте заявку напрямую мастеру-приёмщику в WhatsApp или позвоните в бокс, чтобы согласовать удобное время заезда:
-                </p>
-                <div class="mt-5 flex flex-wrap items-center gap-3">
-                  <a
-                    id="contact-wa-handoff"
-                    href="https://wa.me/79183131912"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[13.5px] font-semibold px-5 py-3 rounded-[2px]"
-                  >
-                    Отправить в WhatsApp →
-                  </a>
-                  <a
-                    href="tel:+79183131912"
-                    class="bg-[#111214] text-[#FBFBF8] font-mono text-[13px] font-medium px-5 py-3 rounded-[2px]"
-                  >
-                    +7 (918) 313-19-12
-                  </a>
-                  <button
-                    id="contact-reset-btn"
-                    type="button"
-                    class="text-[12px] font-mono underline text-[#5C5E64] hover:text-[#111214] cursor-pointer px-2"
-                  >
-                    Изменить
-                  </button>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -1379,7 +1517,7 @@
     </section>
   </main>
 
-  <!-- REFINED EDITORIAL FOOTER -->
+  <!-- FOOTER -->
   <footer class="bg-[#111214] text-[#A8AAB2] border-t border-[#27292F]">
     <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 py-12">
       <div class="flex flex-col md:flex-row md:items-center justify-between gap-6 pb-8 border-b border-[#27292F]">
@@ -1394,10 +1532,10 @@
             />
           </span>
           <div>
-            <div class="font-editorial text-[24px] font-semibold leading-none text-[#FBFBF8]">
-              Вариатор Краснодар
+            <div class="font-bold text-[16px] tracking-[-0.01em] uppercase text-[#FBFBF8]">
+              ВАРИАТОР КРАСНОДАР
             </div>
-            <div class="font-mono text-[10.5px] tracking-[0.12em] uppercase text-[#7E818A] mt-1.5">
+            <div class="font-mono text-[10.5px] tracking-[0.08em] uppercase text-[#7E818A] mt-1">
               ул. Евдокии Бершанской, 345/6 · Ежедневно 09:00–18:00
             </div>
           </div>
@@ -1416,12 +1554,12 @@
             Яндекс Карты (4.6 ★)
           </a>
           <a
-            href="https://yandex.ru/maps/?rtext=~45.034738,39.130524"
+            href="https://2gis.ru/krasnodar/geo/39.130524,45.034738"
             target="_blank"
             rel="noopener noreferrer"
             class="hover:text-[#F0BE00] transition-colors"
           >
-            Яндекс Навигатор
+            2ГИС
           </a>
         </div>
       </div>
@@ -1433,139 +1571,34 @@
     </div>
   </footer>
 
-  <!-- MOBILE STICKY BOTTOM BAR -->
-  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#111214] border-t-2 border-[#F0BE00] px-3 py-2.5 grid grid-cols-2 gap-2.5">
+  <!-- MOBILE STICKY BOTTOM BAR (3-button prostoservis layout: Call | WhatsApp | Route) -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-[#111214] border-t-2 border-[#F0BE00] px-2.5 py-2 grid grid-cols-3 gap-2">
     <a
       href="tel:+79183131912"
-      class="flex items-center justify-center bg-[#C94112] text-[#FBFBF8] text-[14px] font-semibold py-2.5 rounded-[2px]"
+      class="flex items-center justify-center bg-[#C94112] text-[#FBFBF8] text-[13px] font-semibold py-2.5 rounded-[2px]"
     >
       Позвонить
+    </a>
+    <a
+      href="https://wa.me/79183131912"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex items-center justify-center bg-[#181A1E] border border-[#34373F] text-[#FBFBF8] text-[13px] font-semibold py-2.5 rounded-[2px]"
+    >
+      WhatsApp
     </a>
     <a
       href="https://yandex.ru/maps/?rtext=~45.034738,39.130524"
       target="_blank"
       rel="noopener noreferrer"
-      class="flex items-center justify-center bg-[#FBFBF8] text-[#111214] text-[14px] font-semibold py-2.5 rounded-[2px]"
+      class="flex items-center justify-center bg-[#FBFBF8] text-[#111214] text-[13px] font-semibold py-2.5 rounded-[2px]"
     >
       Маршрут
     </a>
   </div>
 
-  <!-- QUICK BOOKING MODAL -->
-  <div
-    id="booking-modal"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="modal-title"
-    class="hidden fixed inset-0 z-50 overlay-veil items-center justify-center p-4"
-  >
-    <div class="w-full max-w-[490px] bg-[#FBFBF8] border border-[#151618]">
-      <div class="px-6 py-4 bg-[#111214] text-[#FBFBF8] flex items-center justify-between gap-4">
-        <div>
-          <div class="font-mono text-[10px] uppercase tracking-[0.14em] text-[#F0BE00]">
-            Вариатор Краснодар · Бершанской, 345/6
-          </div>
-          <h3 id="modal-title" class="font-editorial text-[26px] font-semibold leading-tight mt-0.5">
-            Запись на диагностику КПП
-          </h3>
-        </div>
-        <button
-          type="button"
-          data-close-booking
-          aria-label="Закрыть окно"
-          class="w-8 h-8 flex items-center justify-center border border-[#383B42] hover:border-[#F0BE00] text-[#FBFBF8] font-mono text-xs cursor-pointer"
-        >
-          ×
-        </button>
-      </div>
-
-      <div class="p-6 sm:p-7">
-        <form id="modal-booking-form" class="space-y-5" novalidate>
-          <div>
-            <label for="modal-car" class="block font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C5E64]">
-              Марка и модель авто <span class="text-[#C94112]">*</span>
-            </label>
-            <input
-              id="modal-car"
-              name="car"
-              type="text"
-              required
-              placeholder="Mitsubishi Lancer X / Chery Tiggo 7 Pro"
-              class="stationery-input"
-            />
-          </div>
-
-          <div>
-            <label for="modal-phone" class="block font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C5E64]">
-              Телефон <span class="text-[#C94112]">*</span>
-            </label>
-            <input
-              id="modal-phone"
-              name="phone"
-              type="tel"
-              inputmode="tel"
-              required
-              placeholder="+7 (___) ___-__-__"
-              class="stationery-input font-mono tabular-nums"
-            />
-          </div>
-
-          <div>
-            <label for="modal-issue" class="block font-mono text-[10px] uppercase tracking-[0.14em] text-[#5C5E64]">
-              Коротко о проблеме
-            </label>
-            <textarea
-              id="modal-issue"
-              name="issue"
-              rows="2"
-              placeholder="Пинки, гул, ошибка P0868, замена масла или доп. радиатор"
-              class="stationery-input resize-none"
-            ></textarea>
-          </div>
-
-          <p id="modal-form-error" class="hidden font-mono text-[12px] text-[#C94112]"></p>
-
-          <button
-            type="submit"
-            class="w-full bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[14px] font-semibold py-3.5 rounded-[2px] transition-colors cursor-pointer"
-          >
-            Отправить заявку
-          </button>
-
-          <div class="text-center font-mono text-[11px] text-[#6E7077]">
-            Ежедневно 09:00–18:00 · <a href="tel:+79183131912" class="text-[#111214] font-medium">+7 (918) 313-19-12</a>
-          </div>
-        </form>
-
-        <div id="modal-booking-success" class="hidden space-y-4">
-          <div class="font-mono text-[10.5px] uppercase tracking-[0.14em] text-[#C94112] font-semibold">
-            Данные готовы к отправке
-          </div>
-          <div id="modal-summary-line" class="font-editorial text-[26px] font-semibold text-[#111214]"></div>
-          <p class="text-[14.5px] text-[#4D4F54] leading-relaxed">
-            Откройте готовое сообщение в WhatsApp, чтобы мастер-приёмщик сразу увидел модель авто и симптом, либо позвоните напрямую:
-          </p>
-          <div class="flex flex-col gap-2.5 pt-1">
-            <a
-              id="modal-wa-handoff"
-              href="https://wa.me/79183131912"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="w-full text-center bg-[#C94112] hover:bg-[#AA340C] text-[#FBFBF8] text-[14px] font-semibold py-3.5 rounded-[2px]"
-            >
-              Отправить в WhatsApp →
-            </a>
-            <a
-              href="tel:+79183131912"
-              class="w-full text-center bg-[#111214] text-[#FBFBF8] font-mono text-[13px] font-medium py-3 rounded-[2px]"
-            >
-              Позвонить +7 (918) 313-19-12
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <!-- EXHIBITION PHOTO LIGHTBOX WITH ALBUM NAVIGATION -->
   <div
@@ -1578,8 +1611,8 @@
     <div class="max-w-[1020px] w-full bg-[#111214] border border-[#2F3138]">
       <div class="px-4 sm:px-5 py-3 flex items-center justify-between gap-4 border-b border-[#27292F]">
         <div class="flex items-center gap-3 min-w-0">
-          <span id="lightbox-counter" class="font-mono text-[10.5px] text-[#F0BE00] shrink-0 tabular-nums">01 / 07</span>
-          <div id="lightbox-caption" class="font-mono text-[10.5px] uppercase tracking-[0.11em] text-[#DFDCD4] truncate"></div>
+          <span id="lightbox-counter" class="font-mono text-[10.5px] text-[#F0BE00] shrink-0 tabular-nums">01 / 09</span>
+          <div id="lightbox-caption" class="font-mono text-[10.5px] uppercase tracking-[0.08em] text-[#DFDCD4] truncate"></div>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <button

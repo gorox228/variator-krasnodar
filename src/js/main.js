@@ -97,41 +97,75 @@ const TONE_STYLES = {
   },
 };
 
+// Phone formatting matching prostoservis (+7 (XXX) XXX-XX-XX, strict 10 subscriber digits)
 function formatRuPhone(rawValue) {
   let digits = rawValue.replace(/\D/g, '');
   if (!digits) return '';
-  if (digits.startsWith('8')) {
-    digits = '7' + digits.slice(1);
-  } else if (!digits.startsWith('7')) {
-    digits = '7' + digits;
+  if (digits[0] === '8' || digits[0] === '7') {
+    digits = digits.slice(1);
   }
-  digits = digits.slice(0, 11);
+  digits = digits.slice(0, 10);
 
   let out = '+7';
-  if (digits.length > 1) out += ' (' + digits.slice(1, 4);
-  if (digits.length >= 4) out += ')';
-  if (digits.length > 4) out += ' ' + digits.slice(4, 7);
-  if (digits.length > 7) out += '-' + digits.slice(7, 9);
-  if (digits.length > 9) out += '-' + digits.slice(9, 11);
+  if (digits.length > 0) out += ' (' + digits.slice(0, 3);
+  if (digits.length >= 3) out += ')';
+  if (digits.length > 3) out += ' ' + digits.slice(3, 6);
+  if (digits.length > 6) out += '-' + digits.slice(6, 8);
+  if (digits.length > 8) out += '-' + digits.slice(8, 10);
   return out;
 }
 
-function isPhoneValid(value) {
-  const digits = value.replace(/\D/g, '');
-  return digits.length === 11 && digits.startsWith('7');
+function extractPhoneDigits(rawValue) {
+  let digits = rawValue.replace(/\D/g, '');
+  if (digits.startsWith('7') || digits.startsWith('8')) {
+    digits = digits.slice(1);
+  }
+  return digits;
 }
 
-function attachPhoneMask(input) {
-  if (!input) return;
-  input.addEventListener('focus', () => {
-    if (!input.value.trim()) input.value = '+7 (';
-  });
-  input.addEventListener('input', (e) => {
-    e.target.value = formatRuPhone(e.target.value);
-  });
-  input.addEventListener('blur', () => {
-    if (input.value === '+7 (' || input.value === '+7') input.value = '';
-  });
+// Toast helper (like prostoservis)
+let toastTimer = null;
+function showToast(message) {
+  const toast = document.getElementById('toast');
+  if (!toast) return;
+  toast.textContent = message;
+  toast.classList.add('is-visible');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => {
+    toast.classList.remove('is-visible');
+  }, 4200);
+}
+
+async function copyToClipboard(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+// Scroll to #booking with optional prefill of #booking-service (prostoservis workflow)
+function jumpToBooking(serviceText = '') {
+  const serviceInput = document.getElementById('booking-service');
+  const carInput = document.getElementById('booking-car');
+  const bookingSection = document.getElementById('booking');
+  const form = document.getElementById('booking-form');
+  const success = document.getElementById('booking-success');
+
+  if (form && success && success.classList.contains('is-visible')) {
+    form.style.display = '';
+    success.classList.remove('is-visible');
+  }
+  if (serviceInput && serviceText) {
+    serviceInput.value = serviceText;
+  }
+  if (bookingSection) {
+    bookingSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  if (carInput) {
+    carInput.focus({ preventScroll: true });
+  }
 }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -177,7 +211,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (elStatus && elStatusDot && elStatusText) {
       const tone = TONE_STYLES[item.driveTone] || TONE_STYLES.warn;
-      elStatus.className = `inline-flex items-center gap-2.5 px-3 py-1.5 font-mono text-[10px] sm:text-[11px] font-medium tracking-[0.08em] uppercase ${tone.wrap}`;
+      elStatus.className = `inline-flex items-center gap-2.5 px-3 py-1.5 font-mono text-[10px] sm:text-[11px] font-medium tracking-[0.06em] uppercase ${tone.wrap}`;
       elStatusDot.className = `w-1.5 h-1.5 shrink-0 ${tone.dot}`;
       elStatusText.textContent = item.driveStatus;
     }
@@ -190,10 +224,22 @@ document.addEventListener('DOMContentLoaded', () => {
   symptomButtons.forEach((btn) => {
     btn.addEventListener('click', () => renderSymptom(btn.getAttribute('data-symptom')));
   });
-
   renderSymptom('jerks');
 
-  // 2. Mobile Navigation Drawer
+  // 2. Wire all booking triggers (Price rows, Symptoms, Case Study, Guest Discount, Hero/Header)
+  document.querySelectorAll('[data-book-service]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      jumpToBooking(btn.getAttribute('data-book-service') || '');
+    });
+  });
+
+  if (elBookBtn) {
+    elBookBtn.addEventListener('click', () => {
+      jumpToBooking(elBookBtn.getAttribute('data-prefill') || '');
+    });
+  }
+
+  // 3. Mobile Navigation Drawer
   const mobileMenuBtn = document.getElementById('mobile-menu-btn');
   const mobileMenu = document.getElementById('mobile-menu');
   if (mobileMenuBtn && mobileMenu) {
@@ -210,160 +256,128 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 3. Concierge Booking Modal
-  const bookingModal = document.getElementById('booking-modal');
-  const modalIssue = document.getElementById('modal-issue');
-  const modalCar = document.getElementById('modal-car');
-  const modalPhone = document.getElementById('modal-phone');
-  const modalForm = document.getElementById('modal-booking-form');
-  const modalSuccess = document.getElementById('modal-booking-success');
+  // 4. Prostoservis-Style Booking Form (Channel Picker, Per-Field Errors, WA/TG Links, Copy Text, Reset)
+  let lastBookingText = '';
+  const bookingForm = document.getElementById('booking-form');
+  const bookingService = document.getElementById('booking-service');
+  const bookingCar = document.getElementById('booking-car');
+  const bookingPhone = document.getElementById('booking-phone');
+  const bookingCarError = document.getElementById('booking-car-error');
+  const bookingPhoneError = document.getElementById('booking-phone-error');
+  const bookingSuccess = document.getElementById('booking-success');
+  const bookingSuccessSummary = document.getElementById('booking-success-summary');
+  const bookingWaLink = document.getElementById('booking-wa-link');
+  const bookingTgLink = document.getElementById('booking-tg-link');
+  const bookingCopyBtn = document.getElementById('booking-copy-btn');
+  const bookingResetBtn = document.getElementById('booking-reset');
 
-  function openBookingModal(prefillText = '') {
-    if (!bookingModal) return;
-    bookingModal.classList.remove('hidden');
-    bookingModal.classList.add('flex');
-    document.body.style.overflow = 'hidden';
-    if (modalForm && modalSuccess) {
-      modalForm.classList.remove('hidden');
-      modalSuccess.classList.add('hidden');
+  if (bookingForm && bookingPhone) {
+    bookingPhone.addEventListener('focus', () => {
+      if (!bookingPhone.value) bookingPhone.value = '+7 (';
+    });
+
+    bookingPhone.addEventListener('input', () => {
+      bookingPhone.value = formatRuPhone(bookingPhone.value);
+      bookingPhone.classList.remove('is-invalid');
+      if (bookingPhoneError) bookingPhoneError.textContent = '';
+    });
+
+    bookingPhone.addEventListener('blur', () => {
+      if (bookingPhone.value === '+7 (' || bookingPhone.value === '+7') {
+        bookingPhone.value = '';
+      }
+    });
+
+    if (bookingCar) {
+      bookingCar.addEventListener('input', () => {
+        bookingCar.classList.remove('is-invalid');
+        if (bookingCarError) bookingCarError.textContent = '';
+      });
     }
-    if (modalIssue && prefillText) modalIssue.value = prefillText;
-    if (modalCar) setTimeout(() => modalCar.focus(), 50);
-  }
 
-  function closeBookingModal() {
-    if (!bookingModal) return;
-    bookingModal.classList.add('hidden');
-    bookingModal.classList.remove('flex');
-    document.body.style.overflow = '';
-  }
-
-  document.querySelectorAll('[data-open-booking]').forEach((trigger) => {
-    trigger.addEventListener('click', () => {
-      openBookingModal(trigger.getAttribute('data-prefill') || '');
-    });
-  });
-
-  if (elBookBtn) {
-    elBookBtn.addEventListener('click', () => {
-      const prefill = elBookBtn.getAttribute('data-prefill') || '';
-      const contactIssue = document.getElementById('contact-issue');
-      const contactSection = document.getElementById('contacts');
-      if (contactIssue && contactSection) {
-        contactIssue.value = prefill;
-        contactSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        const contactCar = document.getElementById('contact-car');
-        if (contactCar) contactCar.focus({ preventScroll: true });
-      } else {
-        openBookingModal(prefill);
-      }
-    });
-  }
-
-  document.querySelectorAll('[data-close-booking]').forEach((btn) => {
-    btn.addEventListener('click', closeBookingModal);
-  });
-
-  if (bookingModal) {
-    bookingModal.addEventListener('click', (e) => {
-      if (e.target === bookingModal) closeBookingModal();
-    });
-  }
-
-  // 4. Phone Mask & Form Submission
-  attachPhoneMask(document.getElementById('contact-phone'));
-  attachPhoneMask(modalPhone);
-
-  function bindBookingForm(formEl, successEl, waLinkEl, summaryEl, errorEl) {
-    if (!formEl) return;
-    formEl.addEventListener('submit', (e) => {
+    bookingForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const carInput = formEl.querySelector('[name="car"]');
-      const phoneInput = formEl.querySelector('[name="phone"]');
-      const issueInput = formEl.querySelector('[name="issue"]');
+      let valid = true;
 
-      const car = (carInput?.value || '').trim();
-      const phone = (phoneInput?.value || '').trim();
-      const issue = (issueInput?.value || '').trim();
+      const car = (bookingCar?.value || '').trim();
+      const service = (bookingService?.value || '').trim();
+      const phoneDigits = extractPhoneDigits(bookingPhone.value);
+      const checkedChannel = bookingForm.querySelector('input[name="channel"]:checked');
+      const channel = checkedChannel ? checkedChannel.value : 'Звонок';
 
-      if (!car || car.length < 2) {
-        if (errorEl) {
-          errorEl.textContent = 'Укажите марку и модель автомобиля (например, Nissan Qashqai).';
-          errorEl.classList.remove('hidden');
-        }
-        carInput?.focus();
-        return;
+      if (car.length < 2) {
+        bookingCar?.classList.add('is-invalid');
+        if (bookingCarError) bookingCarError.textContent = 'Укажите марку и модель автомобиля';
+        valid = false;
       }
 
-      if (!isPhoneValid(phone)) {
-        if (errorEl) {
-          errorEl.textContent = 'Введите номер телефона в формате +7 (9XX) XXX-XX-XX.';
-          errorEl.classList.remove('hidden');
-        }
-        phoneInput?.focus();
-        return;
+      if (phoneDigits.length !== 10) {
+        bookingPhone.classList.add('is-invalid');
+        if (bookingPhoneError) bookingPhoneError.textContent = 'Введите 10 цифр номера в формате +7 (___) ___-__-__';
+        valid = false;
       }
 
-      if (errorEl) errorEl.classList.add('hidden');
+      if (!valid) return;
 
-      const waText = [
-        'Здравствуйте! Заявка с сайта «Вариатор Краснодар».',
-        `Автомобиль: ${car}`,
-        `Телефон: ${phone}`,
-        issue ? `Симптом / задача: ${issue}` : 'Нужна диагностика КПП.',
-      ].join('\n');
+      const formattedPhone = formatRuPhone('7' + phoneDigits);
+      lastBookingText = [
+        'Здравствуйте! Хочу записаться в «Вариатор Краснодар» (ул. Евдокии Бершанской, 345/6).',
+        `Авто: ${car}`,
+        service ? `Работа / симптом: ${service}` : null,
+        `Телефон: ${formattedPhone}`,
+        `Удобный канал связи: ${channel}`,
+      ]
+        .filter(Boolean)
+        .join('\n');
 
-      if (waLinkEl) waLinkEl.href = `https://wa.me/79183131912?text=${encodeURIComponent(waText)}`;
-      if (summaryEl) summaryEl.textContent = `${car} · ${phone}`;
+      const summary = [
+        `Авто: ${car}`,
+        service ? `Работа: ${service}` : null,
+        `Телефон: ${formattedPhone}`,
+        `Канал: ${channel}`,
+      ]
+        .filter(Boolean)
+        .join(' · ');
 
-      formEl.classList.add('hidden');
-      if (successEl) successEl.classList.remove('hidden');
+      if (bookingSuccessSummary) {
+        bookingSuccessSummary.textContent = `${summary}. Отправьте готовую заявку сразу в WhatsApp, Telegram или позвоните мастеру.`;
+      }
+      if (bookingWaLink) {
+        bookingWaLink.href = `https://wa.me/79183131912?text=${encodeURIComponent(lastBookingText)}`;
+      }
+      if (bookingTgLink) {
+        bookingTgLink.href = `https://t.me/+79183131912`;
+      }
+
+      bookingForm.style.display = 'none';
+      bookingSuccess?.classList.add('is-visible');
     });
+
+    if (bookingCopyBtn) {
+      bookingCopyBtn.addEventListener('click', async () => {
+        if (!lastBookingText) return;
+        const ok = await copyToClipboard(lastBookingText);
+        if (ok) showToast('Текст заявки скопирован в буфер обмена');
+      });
+    }
+
+    if (bookingResetBtn) {
+      bookingResetBtn.addEventListener('click', () => {
+        bookingForm.reset();
+        lastBookingText = '';
+        bookingForm.style.display = '';
+        bookingSuccess?.classList.remove('is-visible');
+        bookingCar?.focus();
+      });
+    }
   }
 
-  bindBookingForm(
-    document.getElementById('contact-booking-form'),
-    document.getElementById('contact-booking-success'),
-    document.getElementById('contact-wa-handoff'),
-    document.getElementById('contact-summary-line'),
-    document.getElementById('contact-form-error')
-  );
-
-  bindBookingForm(
-    modalForm,
-    modalSuccess,
-    document.getElementById('modal-wa-handoff'),
-    document.getElementById('modal-summary-line'),
-    document.getElementById('modal-form-error')
-  );
-
-  const resetContactBtn = document.getElementById('contact-reset-btn');
-  if (resetContactBtn) {
-    resetContactBtn.addEventListener('click', () => {
-      const f = document.getElementById('contact-booking-form');
-      const s = document.getElementById('contact-booking-success');
-      if (f && s) {
-        f.reset();
-        s.classList.add('hidden');
-        f.classList.remove('hidden');
-      }
-    });
-  }
-
-  // 5. Copy Coordinates
+  // 5. Copy Coordinates with Toast Notification
   const copyCoordsBtn = document.getElementById('copy-coords-btn');
   if (copyCoordsBtn) {
     copyCoordsBtn.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText('45.034738, 39.130524');
-        const original = copyCoordsBtn.textContent;
-        copyCoordsBtn.textContent = 'СКОПИРОВАНО';
-        setTimeout(() => {
-          copyCoordsBtn.textContent = original;
-        }, 1800);
-      } catch {
-        // Ignored cleanly
-      }
+      const ok = await copyToClipboard('45.034738, 39.130524');
+      if (ok) showToast('Координаты 45.034738, 39.130524 скопированы');
     });
   }
 
@@ -576,14 +590,14 @@ document.addEventListener('DOMContentLoaded', () => {
         isOpen = true;
         const left = closeMin - totalMin;
         if (left <= 60) {
-          label = `Сейчас открыто · закроемся через ${left} мин`;
+          label = `Открыто сейчас · закроемся через ${left} мин`;
         } else {
-          label = 'Сейчас открыто · принимаем до 18:00';
+          label = 'Открыто сейчас · до 18:00';
         }
       } else if (totalMin < openMin) {
-        label = 'Откроемся сегодня в 09:00 (Краснодар)';
+        label = 'Откроемся сегодня в 09:00';
       } else {
-        label = 'Откроемся завтра в 09:00 (Краснодар)';
+        label = 'Откроемся завтра в 09:00';
       }
 
       const railDot = document.getElementById('live-hours-dot');
@@ -608,7 +622,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 9. Active Header Navigation Scroll Spy
   const navLinks = document.querySelectorAll('[data-nav-target]');
-  const spyTargets = ['prices', 'symptoms', 'reviews', 'contacts']
+  const spyTargets = ['prices', 'symptoms', 'reviews', 'booking', 'contacts']
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
@@ -631,7 +645,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
-      closeBookingModal();
       closeLightbox();
     } else if (lightbox && !lightbox.classList.contains('hidden')) {
       if (e.key === 'ArrowLeft') renderLightboxSlide(currentSlideIdx - 1);
