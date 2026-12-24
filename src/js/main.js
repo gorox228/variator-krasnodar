@@ -267,7 +267,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const bookingSuccess = document.getElementById('booking-success');
   const bookingSuccessSummary = document.getElementById('booking-success-summary');
   const bookingWaLink = document.getElementById('booking-wa-link');
-  const bookingTgLink = document.getElementById('booking-tg-link');
   const bookingCopyBtn = document.getElementById('booking-copy-btn');
   const bookingResetBtn = document.getElementById('booking-reset');
 
@@ -340,13 +339,10 @@ document.addEventListener('DOMContentLoaded', () => {
         .join(' · ');
 
       if (bookingSuccessSummary) {
-        bookingSuccessSummary.textContent = `${summary}. Отправьте готовую заявку сразу в WhatsApp, Telegram или позвоните мастеру.`;
+        bookingSuccessSummary.textContent = `${summary}. Отправьте готовую заявку сразу в WhatsApp или позвоните мастеру.`;
       }
       if (bookingWaLink) {
         bookingWaLink.href = `https://wa.me/79183131912?text=${encodeURIComponent(lastBookingText)}`;
-      }
-      if (bookingTgLink) {
-        bookingTgLink.href = `https://t.me/+79183131912`;
       }
 
       bookingForm.style.display = 'none';
