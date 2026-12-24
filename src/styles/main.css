@@ -1,28 +1,30 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  --color-paper: #F3F2EE;
-  --color-paper-alt: #E9E6DD;
-  --color-paper-light: #FAF9F6;
-  --color-asphalt: #141517;
-  --color-asphalt-soft: #1E2024;
-  --color-ink-muted: #4C4E54;
-  --color-ink-subtle: #6E7077;
-  --color-rule: #D8D5CC;
-  --color-rule-strong: #141517;
-  --color-signal: #D94B16;
-  --color-signal-hover: #BA3D0F;
-  --color-cvt-yellow: #F7C600;
+  --color-paper: #F5F3EE;
+  --color-paper-warm: #EDE9E0;
+  --color-ivory: #FBFBF8;
+  --color-obsidian: #111214;
+  --color-obsidian-elevated: #181A1E;
+  --color-ink: #151618;
+  --color-ink-muted: #4D4F54;
+  --color-ink-subtle: #787A80;
+  --color-hairline: #D6D1C6;
+  --color-hairline-dark: #27292F;
+  --color-vermilion: #C94112;
+  --color-vermilion-hover: #AA340C;
+  --color-brass: #F0BE00;
 }
 
 @layer base {
   html {
     scroll-behavior: smooth;
     background-color: var(--color-paper);
-    color: var(--color-asphalt);
+    color: var(--color-ink);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -30,72 +32,130 @@
 
   body {
     background-color: var(--color-paper);
-    color: var(--color-asphalt);
+    color: var(--color-ink);
     overflow-x: hidden;
   }
 
   ::selection {
-    background-color: var(--color-cvt-yellow);
-    color: var(--color-asphalt);
+    background-color: var(--color-brass);
+    color: var(--color-obsidian);
   }
 }
 
-/* Technical drafting-grid hairline utilities */
-.tech-border {
-  border-color: var(--color-rule);
+.font-editorial {
+  font-family: var(--font-serif);
+  font-feature-settings: "lnum" 1, "kern" 1;
 }
 
-.tech-border-ink {
-  border-color: var(--color-asphalt);
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
-/* Sharp geometric focus ring */
 a:focus-visible,
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
-  outline: 2px solid var(--color-signal);
-  outline-offset: 2px;
+  outline: 1.5px solid var(--color-vermilion);
+  outline-offset: 3px;
 }
 
-/* Symptom selector active state */
+/* Editorial underline link hover */
+.editorial-link {
+  position: relative;
+}
+.editorial-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 100%;
+  height: 1px;
+  background-color: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform 220ms ease;
+}
+.editorial-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+/* Symptom rail items — refined borderless architectural list */
 .symptom-btn {
-  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+  position: relative;
+  transition: background-color 180ms ease, color 180ms ease, padding-left 180ms ease;
+}
+
+.symptom-btn::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background-color: transparent;
+  transition: background-color 180ms ease;
 }
 
 .symptom-btn[aria-selected="true"] {
-  background-color: var(--color-asphalt);
-  color: var(--color-paper-light);
-  border-color: var(--color-asphalt);
+  background-color: var(--color-ivory);
+  padding-left: 1.5rem;
+}
+
+.symptom-btn[aria-selected="true"]::before {
+  background-color: var(--color-vermilion);
+}
+
+.symptom-btn[aria-selected="true"] .symptom-title {
+  color: var(--color-obsidian);
 }
 
 .symptom-btn[aria-selected="true"] .symptom-code {
-  color: var(--color-cvt-yellow);
+  color: var(--color-vermilion);
 }
 
-.symptom-btn[aria-selected="true"] .symptom-sub {
-  color: #B7B9BF;
-}
-
-/* Subtle photo framing without overlays */
-.workshop-figure img {
+/* Subtle photographic plate zoom */
+.photo-plate img {
   display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 280ms ease;
+  transition: transform 420ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.workshop-figure:hover img {
-  transform: scale(1.018);
+.photo-plate:hover img {
+  transform: scale(1.025);
 }
 
-/* Modal & Lightbox crisp visibility */
-.overlay-backdrop {
-  background-color: rgba(20, 21, 23, 0.78);
+/* Architectural registration marks on technical dossier */
+.reg-frame {
+  position: relative;
 }
 
-/* Tabular numbers for aligned prices, phones, and coordinates */
-.tabular-nums {
-  font-variant-numeric: tabular-nums;
+/* Stationery underline inputs for concierge booking desk */
+.stationery-input {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #B9B3A5;
+  padding: 0.7rem 0;
+  font-size: 15px;
+  color: var(--color-obsidian);
+  border-radius: 0;
+  transition: border-color 160ms ease;
+}
+
+.stationery-input::placeholder {
+  color: #8D8B84;
+}
+
+.stationery-input:focus {
+  outline: none;
+  border-bottom-color: var(--color-obsidian);
+  box-shadow: inset 0 -1px 0 0 var(--color-obsidian);
+}
+
+/* Solid dark overlay veil */
+.overlay-veil {
+  background-color: rgba(17, 18, 20, 0.84);
 }
