@@ -75,9 +75,33 @@ textarea:focus-visible {
   transform-origin: right;
   transition: transform 220ms ease;
 }
-.editorial-link:hover::after {
+.editorial-link:hover::after,
+.editorial-link[data-active="true"]::after {
   transform: scaleX(1);
   transform-origin: left;
+}
+
+.editorial-link[data-active="true"] {
+  color: var(--color-vermilion);
+}
+
+/* Case study step buttons */
+.case-step-btn {
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.case-step-btn[aria-selected="true"] {
+  background-color: var(--color-obsidian);
+  color: var(--color-ivory);
+  border-color: var(--color-obsidian);
+}
+
+.case-step-btn[aria-selected="true"] .case-step-num {
+  color: var(--color-brass);
+}
+
+.case-step-btn[aria-selected="true"] .case-step-meta {
+  color: #A8AAB2;
 }
 
 /* Symptom rail items — refined borderless architectural list */

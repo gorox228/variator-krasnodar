@@ -367,11 +367,84 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 6. Exhibition Lightbox
+  // 6. Exhibition Lightbox with Full Album Navigation (Arrows + Counter)
   const lightbox = document.getElementById('photo-lightbox');
   const lightboxImg = document.getElementById('lightbox-img');
   const lightboxCaption = document.getElementById('lightbox-caption');
+  const lightboxCounter = document.getElementById('lightbox-counter');
+  const lightboxPrev = document.getElementById('lightbox-prev');
+  const lightboxNext = document.getElementById('lightbox-next');
   const lightboxClose = document.getElementById('lightbox-close');
+
+  const albumSlides = [
+    {
+      src: './images/real/hero-workshop.webp',
+      caption: 'Дефектовка и ревизия гидроблока вариатора CVT на столе мастера · ул. Е. Бершанской, 345/6',
+    },
+    {
+      src: './images/real/process-assembly.webp',
+      caption: 'Сборка планетарного узла и фрикционного пакета в открытом корпусе КПП',
+    },
+    {
+      src: './images/real/process-caliper.webp',
+      caption: 'Точный замер износа и зазоров электронным штангенциркулем при дефектовке',
+    },
+    {
+      src: './images/real/process-belt-cones.webp',
+      caption: 'Стальной толкающий ремень и рабочая поверхность конусов вариатора CVT',
+    },
+    {
+      src: './images/real/process-oilpan.webp',
+      caption: 'Снятие поддона на подъёмнике, доступ к гидроблоку и очистка магнитов',
+    },
+    {
+      src: './images/real/process-cvt-unit.webp',
+      caption: 'Восстановленный вариатор CVT с гидротрансформатором перед монтажом',
+    },
+    {
+      src: './images/real/process-lift-bay.webp',
+      caption: 'Рабочий пост с подъёмником в автосервисе Вариатор Краснодар',
+    },
+    {
+      src: './images/real/process-workbench.webp',
+      caption: 'Верстак агрегатчика и специнструмент в боксе на ул. Е. Бершанской, 345/6',
+    },
+    {
+      src: './images/real/exterior.webp',
+      caption: 'Фасад и въезд в сервис Вариатор Краснодар · ориентир вывеска «СТО»',
+    },
+  ];
+
+  let currentSlideIdx = 0;
+
+  function renderLightboxSlide(idx) {
+    currentSlideIdx = (idx + albumSlides.length) % albumSlides.length;
+    const slide = albumSlides[currentSlideIdx];
+    if (lightboxImg) {
+      lightboxImg.src = slide.src;
+      lightboxImg.alt = slide.caption;
+    }
+    if (lightboxCaption) lightboxCaption.textContent = slide.caption;
+    if (lightboxCounter) {
+      const n = String(currentSlideIdx + 1).padStart(2, '0');
+      const total = String(albumSlides.length).padStart(2, '0');
+      lightboxCounter.textContent = `${n} / ${total}`;
+    }
+  }
+
+  function openLightboxBySrc(src, fallbackCaption) {
+    if (!lightbox) return;
+    const foundIdx = albumSlides.findIndex((s) => s.src === src);
+    if (foundIdx >= 0) {
+      renderLightboxSlide(foundIdx);
+    } else if (lightboxImg && lightboxCaption) {
+      lightboxImg.src = src;
+      lightboxCaption.textContent = fallbackCaption || '';
+    }
+    lightbox.classList.remove('hidden');
+    lightbox.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+  }
 
   function closeLightbox() {
     if (!lightbox) return;
@@ -382,16 +455,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.querySelectorAll('[data-lightbox-src]').forEach((el) => {
     el.addEventListener('click', () => {
-      if (!lightbox || !lightboxImg || !lightboxCaption) return;
-      lightboxImg.src = el.getAttribute('data-lightbox-src') || '';
-      lightboxImg.alt = el.getAttribute('data-lightbox-caption') || '';
-      lightboxCaption.textContent = el.getAttribute('data-lightbox-caption') || '';
-      lightbox.classList.remove('hidden');
-      lightbox.classList.add('flex');
-      document.body.style.overflow = 'hidden';
+      openLightboxBySrc(
+        el.getAttribute('data-lightbox-src') || '',
+        el.getAttribute('data-lightbox-caption') || ''
+      );
     });
   });
 
+  if (lightboxPrev) lightboxPrev.addEventListener('click', () => renderLightboxSlide(currentSlideIdx - 1));
+  if (lightboxNext) lightboxNext.addEventListener('click', () => renderLightboxSlide(currentSlideIdx + 1));
   if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
   if (lightbox) {
     lightbox.addEventListener('click', (e) => {
@@ -399,10 +471,171 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // 7. Editorial Case Study Spread (P0868 Under the Microscope)
+  const CASE_STEPS = [
+    {
+      tag: 'ЭТАП 01 / ПРИЁМКА И СКАНЕР',
+      title: 'Фиксация просадки давления и осмотр на подъёмнике',
+      desc: 'Клиент обратился с периодическим Check Engine. Сканер показал активную ошибку P0868 — критически низкое вторичное давление в вариаторе. Прежде чем снимать агрегат, проверили уровень и состояние жидкости, температуру масла и герметичность контура охлаждения.',
+      unit: 'Вторичный контур CVT',
+      result: 'Подтверждён код P0868',
+      photo: './images/real/process-lift-bay.webp',
+      caption: 'Этап 01 · Пост подъёмника · первичная диагностика',
+    },
+    {
+      tag: 'ЭТАП 02 / РЕВИЗИЯ ГИДРОБЛОКА',
+      title: 'Снятие поддона и вскрытие гидроблока на столе',
+      desc: 'Сняли поддон, оценили налёт на магнитах и вскрыли гидроблок. Обнаружили заедание регулирующего клапана и загрязнение каналов продуктами износа — именно это роняло рабочее давление на прогретой коробке в пробках.',
+      unit: 'Гидроблок и соленоиды',
+      result: 'Требуется замена гидроблока',
+      photo: './images/real/hero-workshop.webp',
+      caption: 'Этап 02 · Разборка гидроблока на рабочем столе мастера',
+    },
+    {
+      tag: 'ЭТАП 03 / ИНСТРУМЕНТАЛЬНЫЙ КОНТРОЛЬ',
+      title: 'Замер выработки и проверка конусов с ремнём',
+      desc: 'Чтобы клиент не вернулся через пару тысяч километров, провели замер посадочных допусков электронным штангенциркулем и осмотрели состояние конусов и стального ремня. Критических задиров на шкивах нет — капитальная замена конусов не потребовалась.',
+      unit: 'Конусы · ремень · зазоры',
+      result: 'Механика в рабочем допуске',
+      photo: './images/real/process-caliper.webp',
+      caption: 'Этап 03 · Замер зазоров и выработки штангенциркулем',
+    },
+    {
+      tag: 'ЭТАП 04 / СБОРКА И ДОП. ОХЛАЖДЕНИЕ',
+      title: 'Новый гидроблок, свежее масло и доп. радиатор к лету',
+      desc: 'Установили исправный гидроблок, заменили фильтры и трансмиссионную жидкость, а также смонтировали дополнительный радиатор охлаждения вариатора. После тестовой поездки давление вышло в норму, ошибка P0868 больше не возвращалась.',
+      unit: 'Гидроблок + доп. радиатор',
+      result: 'Давление в норме · готов к жаре',
+      photo: './images/real/process-workbench.webp',
+      caption: 'Этап 04 · Верстак агрегатчика · финальная сборка и проверка',
+    },
+  ];
+
+  const caseStepBtns = document.querySelectorAll('[data-case-step]');
+  const caseCounter = document.getElementById('case-counter');
+  const casePhoto = document.getElementById('case-photo');
+  const casePhotoCaption = document.getElementById('case-photo-caption');
+  const casePlateTrigger = document.getElementById('case-plate-trigger');
+  const caseStageTag = document.getElementById('case-stage-tag');
+  const caseStageTitle = document.getElementById('case-stage-title');
+  const caseStageDesc = document.getElementById('case-stage-desc');
+  const caseSpecUnit = document.getElementById('case-spec-unit');
+  const caseSpecResult = document.getElementById('case-spec-result');
+  let activeCaseIdx = 0;
+
+  function renderCaseStep(idx) {
+    activeCaseIdx = (idx + CASE_STEPS.length) % CASE_STEPS.length;
+    const step = CASE_STEPS[activeCaseIdx];
+    caseStepBtns.forEach((b) => {
+      b.setAttribute('aria-selected', String(Number(b.getAttribute('data-case-step')) === activeCaseIdx));
+    });
+    if (caseCounter) caseCounter.textContent = `0${activeCaseIdx + 1} / 0${CASE_STEPS.length}`;
+    if (casePhoto) {
+      casePhoto.src = step.photo;
+      casePhoto.alt = step.caption;
+    }
+    if (casePhotoCaption) casePhotoCaption.textContent = step.caption;
+    if (casePlateTrigger) {
+      casePlateTrigger.setAttribute('data-lightbox-src', step.photo);
+      casePlateTrigger.setAttribute('data-lightbox-caption', step.caption);
+    }
+    if (caseStageTag) caseStageTag.textContent = step.tag;
+    if (caseStageTitle) caseStageTitle.textContent = step.title;
+    if (caseStageDesc) caseStageDesc.textContent = step.desc;
+    if (caseSpecUnit) caseSpecUnit.textContent = step.unit;
+    if (caseSpecResult) caseSpecResult.textContent = step.result;
+  }
+
+  caseStepBtns.forEach((btn) => {
+    btn.addEventListener('click', () => renderCaseStep(Number(btn.getAttribute('data-case-step'))));
+  });
+  const casePrevBtn = document.getElementById('case-prev-btn');
+  const caseNextBtn = document.getElementById('case-next-btn');
+  if (casePrevBtn) casePrevBtn.addEventListener('click', () => renderCaseStep(activeCaseIdx - 1));
+  if (caseNextBtn) caseNextBtn.addEventListener('click', () => renderCaseStep(activeCaseIdx + 1));
+  renderCaseStep(0);
+
+  // 8. Live Workshop Open/Closed Status in Krasnodar Time (Europe/Moscow, UTC+3, 09:00-18:00 daily)
+  function updateLiveWorkshopStatus() {
+    try {
+      const parts = new Intl.DateTimeFormat('ru-RU', {
+        timeZone: 'Europe/Moscow',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false,
+      }).formatToParts(new Date());
+      const hour = Number(parts.find((p) => p.type === 'hour')?.value ?? 12);
+      const minute = Number(parts.find((p) => p.type === 'minute')?.value ?? 0);
+      const totalMin = hour * 60 + minute;
+      const openMin = 9 * 60;
+      const closeMin = 18 * 60;
+
+      let label = '';
+      let isOpen = false;
+      if (totalMin >= openMin && totalMin < closeMin) {
+        isOpen = true;
+        const left = closeMin - totalMin;
+        if (left <= 60) {
+          label = `Сейчас открыто · закроемся через ${left} мин`;
+        } else {
+          label = 'Сейчас открыто · принимаем до 18:00';
+        }
+      } else if (totalMin < openMin) {
+        label = 'Откроемся сегодня в 09:00 (Краснодар)';
+      } else {
+        label = 'Откроемся завтра в 09:00 (Краснодар)';
+      }
+
+      const railDot = document.getElementById('live-hours-dot');
+      const railText = document.getElementById('live-hours-text');
+      const contactsDot = document.getElementById('live-hours-contacts-dot');
+      const contactsText = document.getElementById('live-hours-contacts-text');
+
+      if (railText) railText.textContent = label;
+      if (contactsText) contactsText.textContent = label;
+      [railDot, contactsDot].forEach((dot) => {
+        if (!dot) return;
+        dot.className = isOpen
+          ? 'w-1.5 h-1.5 bg-[#59B374]'
+          : 'w-1.5 h-1.5 bg-[#8E9199]';
+      });
+    } catch {
+      // Fallback text already present in HTML
+    }
+  }
+  updateLiveWorkshopStatus();
+  setInterval(updateLiveWorkshopStatus, 60000);
+
+  // 9. Active Header Navigation Scroll Spy
+  const navLinks = document.querySelectorAll('[data-nav-target]');
+  const spyTargets = ['prices', 'symptoms', 'reviews', 'contacts']
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+
+  if ('IntersectionObserver' in window && spyTargets.length && navLinks.length) {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            const activeId = entry.target.id;
+            navLinks.forEach((link) => {
+              link.setAttribute('data-active', String(link.getAttribute('data-nav-target') === activeId));
+            });
+          }
+        });
+      },
+      { rootMargin: '-25% 0px -60% 0px', threshold: 0 }
+    );
+    spyTargets.forEach((sec) => observer.observe(sec));
+  }
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') {
       closeBookingModal();
       closeLightbox();
+    } else if (lightbox && !lightbox.classList.contains('hidden')) {
+      if (e.key === 'ArrowLeft') renderLightboxSlide(currentSlideIdx - 1);
+      if (e.key === 'ArrowRight') renderLightboxSlide(currentSlideIdx + 1);
     }
   });
 });
